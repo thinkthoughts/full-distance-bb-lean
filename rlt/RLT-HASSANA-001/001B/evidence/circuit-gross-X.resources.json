@@ -1,0 +1,19 @@
+{
+ "command": [
+  "python3",
+  "/home/claude/full-distance-bb-lean/rlt/RLT-HASSANA-001/001B/tools/circuit_audit.py",
+  "gross-X",
+  "/home/claude/acq/hf",
+  "/home/claude/full-distance-bb-lean",
+  "circ",
+  "--stim",
+  "--controls"
+ ],
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 6.74,
+ "cpu_s": 6.72,
+ "peak_rss_mib": 206.0,
+ "limit_s": 7200.0,
+ "limit_data_gib": 6.0
+}

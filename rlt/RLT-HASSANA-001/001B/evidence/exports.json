@@ -1,0 +1,70 @@
+{
+ "note": "exports kept outside Git; regenerate with the pinned tools",
+ "exports": [
+  {
+   "file": "CERT.ndjson",
+   "bytes": 12977369,
+   "sha256": "59f6a74d156ac9f0bc546e7b88655c02553fd6058d257ffe0c93577dbb378350"
+  },
+  {
+   "file": "COST.ndjson",
+   "bytes": 15694167,
+   "sha256": "b8711a93af9b4a1815b2a22edcd802fec8bfc61d3ee20e6bd9497f63573df59c"
+  },
+  {
+   "file": "FRAME.ndjson",
+   "bytes": 16925428,
+   "sha256": "621f67e25b05c0f9528e36d109d284ce97931eea039267d63de86937540da6ec"
+  },
+  {
+   "file": "LIB-gross.ndjson",
+   "bytes": 74520075,
+   "sha256": "b7528b1ab13ee669222c5f8775e0103eb73eb6d369343e6dde27d8851c6cead7"
+  },
+  {
+   "file": "LIB-two_gross.ndjson",
+   "bytes": 20619978,
+   "sha256": "709fdb7b308f1cb554a7ea181bbf9bf57f973ad21312d8efb7d79db75a41b383"
+  },
+  {
+   "file": "N10.ndjson",
+   "bytes": 6380132,
+   "sha256": "ba6fe7a889a96a4dae5e6f54b7a70d5ae9733598cca094739d52b1c5f5869e4b"
+  },
+  {
+   "file": "N11.ndjson",
+   "bytes": 10619,
+   "sha256": "2e00e34e5aae15211c1656d13f898e1a3d0148ff79f29d776ccc70037c24d2e0"
+  },
+  {
+   "file": "N11b.ndjson",
+   "bytes": 13050,
+   "sha256": "ac27d6414d8ed5fc2062c153e0eb67ac47691fe9581f99b6307c38868b42c045"
+  },
+  {
+   "file": "N19-CERT.ndjson",
+   "bytes": 12977379,
+   "sha256": "72181a57457475d9e015ca46da23d40e3f9e95e473b8533bec6309e3d14664d3"
+  },
+  {
+   "file": "N19-FRAME.ndjson",
+   "bytes": 16925438,
+   "sha256": "01d771c1a1543630cb852c3d3482a930567d1a50393bce4b8f6fccec50030dce"
+  },
+  {
+   "file": "PHYS.ndjson",
+   "bytes": 61402301,
+   "sha256": "47f9bbe83c8826ecedc4395ac7341a5277f6e66fa2a4e373b188836685151d0a"
+  },
+  {
+   "file": "SYM.ndjson",
+   "bytes": 11009220,
+   "sha256": "2446c74413a80be180d813bbb29dd1e9338682a65477dfe0593babdebd9a385e"
+  },
+  {
+   "file": "reference.ndjson",
+   "bytes": 13043,
+   "sha256": "17cfab482d1c57a09487a50062c5fdb10f464f14c01bffe68a870cc551a4079e"
+  }
+ ]
+}

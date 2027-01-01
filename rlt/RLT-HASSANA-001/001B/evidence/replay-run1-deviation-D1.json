@@ -1,0 +1,1513 @@
+{
+ "executables": {
+  "oxilean": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f",
+  "nanoda": "693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef",
+  "lean4export": "aba1469d4ec9ba98c42fbdc634b400fa2bac1028a79c613a25970786002a69ca",
+  "lean": "8fadc3ed92cc9decb94c96ee9c0876e91e03a3a5e69138f32114f02789e2766c"
+ },
+ "obligations": {
+  "L1 build gross": {
+   "status": "PASS",
+   "modules": 66,
+   "not_pass": [],
+   "sources_equal_receipts": 66,
+   "sorry_warnings": 0
+  },
+  "L7 diagnostic: object digests equal publisher receipts, gross": {
+   "status": "RECORDED",
+   "equal": 66,
+   "of": 66
+  },
+  "L1 build two_gross": {
+   "status": "PASS",
+   "modules": 25,
+   "not_pass": [],
+   "sources_equal_receipts": 25,
+   "sorry_warnings": 0
+  },
+  "L7 diagnostic: object digests equal publisher receipts, two_gross": {
+   "status": "RECORDED",
+   "equal": 25,
+   "of": 25
+  },
+  "L2 axiom names gross": {
+   "status": "PASS",
+   "constants": 2621,
+   "theorems": 1472,
+   "declared_axioms": [],
+   "constants_outside_standard_three": [],
+   "theorems_by_axiom_set": {
+    "": 636,
+    "Classical.choice,Quot.sound,propext": 272,
+    "Classical.choice,propext": 1,
+    "Quot.sound": 9,
+    "Quot.sound,propext": 227,
+    "propext": 327
+   },
+   "flagged": {
+    "unsafe": [],
+    "partial": [
+     "LeanBB.separated._unsafe_rec",
+     "LeanBB.weightValue._unsafe_rec",
+     "LeanBB.countRows._unsafe_rec",
+     "LeanBB.natPlanes._unsafe_rec",
+     "LeanBB.planeValue._unsafe_rec",
+     "LeanBB.weightedPlanes._unsafe_rec",
+     "LeanBB.comparePlanes._unsafe_rec",
+     "LeanBB.addPlanes._unsafe_rec",
+     "LeanBB.indexMask._unsafe_rec",
+     "LeanBB.checkCertificate._unsafe_rec",
+     "LeanBB.act._unsafe_rec",
+     "LeanBB.checkFast._unsafe_rec",
+     "LeanBB.checkEnum._unsafe_rec",
+     "LeanBB.checkLift._unsafe_rec",
+     "LeanBB.checkFastLift._unsafe_rec",
+     "LeanBB.CertificateLoader.parse._unsafe_rec",
+     "LeanBB.LookupTree.get._unsafe_rec",
+     "LeanBB.LookupLoader.makeTree._unsafe_rec",
+     "PauliBridge.Dual.backward._unsafe_rec",
+     "PauliBridge.Dual.Table.fill._unsafe_rec",
+     "PauliBridge.Dual.Table.get._unsafe_rec",
+     "PauliBridge.Dual.Table.put._unsafe_rec",
+     "PauliBridge.Dual.fastBackward._unsafe_rec",
+     "PauliBridge.Concrete.Linear.sumFrames._unsafe_rec",
+     "PauliBridge.Concrete.Linear.sumEffects._unsafe_rec",
+     "PauliBridge.ResponseExport.rowsCheck._unsafe_rec",
+     "PauliBridge.Source.lowerProgram._unsafe_rec",
+     "PauliBridge.Coupling.relabel._unsafe_rec",
+     "PauliBridge.Coupling.run._unsafe_rec",
+     "PauliBridge.Coupling.liftProgram._unsafe_rec",
+     "PauliBridge.Coupling.referenceCheck._unsafe_rec",
+     "PauliBridge.Dual.Loader.makeTable._unsafe_rec",
+     "PauliBridge.Source.decimalDigitsAux._unsafe_rec"
+    ],
+    "implemented_by": [],
+    "extern": []
+   },
+   "resources": {
+    "command": [
+     "/home/claude/tools/lean/bin/lean",
+     "--run",
+     "/home/claude/full-distance-bb-lean/rlt/RLT-HASSANA-001/001B/tools/AxiomAudit.lean",
+     "LeanBB.XorSpace",
+     "LeanBB.Bounds",
+     "LeanBB.BitSums",
+     "LeanBB.Checker",
+     "LeanBB.Threshold",
+     "LeanBB.Model",
+     "LeanBB.Projection",
+     "LeanBB.Morphisms",
+     "LeanBB.ChoiceSymmetry",
+     "LeanBB.FastChecker",
+     "LeanBB.Enumeration",
+     "LeanBB.RankThreshold",
+     "LeanBB.EnumerationThreshold",
+     "LeanBB.LiftChecker",
+     "LeanBB.FastLiftChecker",
+     "LeanBB.Join",
+     "LeanBB.LoadCertificate",
+     "LeanBB.Tree",
+     "LeanBB.LoadLookup",
+     "LeanBB.LoadNat",
+     "LeanBB.LoadPair",
+     "LeanBB.Refinement",
+     "PauliBridge.Concrete",
+     "PauliBridge.PackedLinearity",
+     "PauliBridge.DualCore",
+     "PauliBridge.DualStep",
+     "PauliBridge.Backward",
+     "PauliBridge.ResponseTable",
+     "PauliBridge.FastBackward",
+     "PauliBridge.FastCertificate",
+     "PauliBridge.AssemblyCore",
+     "PauliBridge.AssemblyKeys",
+     "PauliBridge.WellFormed",
+     "PauliBridge.Certificates",
+     "PauliBridge.PackedComposition",
+     "PauliBridge.PackedTransfer",
+     "PauliBridge.FrameDistance",
+     "PauliBridge.ProjectedTransfer",
+     "PauliBridge.ResponseExport",
+     "PauliBridge.ResponseExportComplete",
+     "PauliBridge.CircuitExportCore",
+     "PauliBridge.RegisterLocal",
+     "PauliBridge.RegisterCore",
+     "PauliBridge.RegisterActions",
+     "PauliBridge.RegisterCNOT",
+     "PauliBridge.SourceAST",
+     "PauliBridge.CouplingCore",
+     "PauliBridge.CouplingStep",
+     "PauliBridge.CouplingCircuit",
+     "PauliBridge.SourceBounds",
+     "PauliBridge.CouplingLift",
+     "PauliBridge.CouplingReferenceAPI",
+     "PauliBridge.RegisterLeft",
+     "PauliBridge.RegisterScale",
+     "PauliBridge.CouplingReferenceCore",
+     "PauliBridge.CouplingReferenceStep",
+     "PauliBridge.CouplingReference",
+     "PauliBridge.FullXBase",
+     "PauliBridge.FullZBase",
+     "PauliBridge.LoadResponseTable",
+     "PauliBridge.PhysicalSupport",
+     "PauliBridge.PhysicalDistance",
+     "PauliBridge.SourceBytes",
+     "PauliBridge.SourceNoiseSupport",
+     "PauliBridge.SourceQuantumCertificate",
+     "PauliBridge.SourceReferenceAssembly"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 50.72,
+    "cpu_s": 50.4,
+    "peak_rss_mib": 4827.5,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "raw_sha256": "4a1541b5c5161303197420af8e95620e1694aa4e317e956de71d467983466bd3"
+  },
+  "L2 axiom names two_gross": {
+   "status": "PASS",
+   "constants": 694,
+   "theorems": 359,
+   "declared_axioms": [],
+   "constants_outside_standard_three": [],
+   "theorems_by_axiom_set": {
+    "": 68,
+    "Classical.choice,Quot.sound,propext": 32,
+    "Quot.sound": 1,
+    "Quot.sound,propext": 173,
+    "propext": 85
+   },
+   "flagged": {
+    "unsafe": [],
+    "partial": [
+     "LeanBB.separated._unsafe_rec",
+     "LeanBB.weightValue._unsafe_rec",
+     "LeanBB.countRows._unsafe_rec",
+     "LeanBB.natPlanes._unsafe_rec",
+     "LeanBB.planeValue._unsafe_rec",
+     "LeanBB.weightedPlanes._unsafe_rec",
+     "LeanBB.comparePlanes._unsafe_rec",
+     "LeanBB.addPlanes._unsafe_rec",
+     "LeanBB.indexMask._unsafe_rec",
+     "LeanBB.checkCertificate._unsafe_rec",
+     "LeanBB.checkFast._unsafe_rec",
+     "LeanBB.CertificateLoader.parse._unsafe_rec",
+     "LeanBB.LookupTree.get._unsafe_rec",
+     "LeanBB.LookupLoader.makeTree._unsafe_rec",
+     "LeanBB.act._unsafe_rec"
+    ],
+    "implemented_by": [],
+    "extern": []
+   },
+   "resources": {
+    "command": [
+     "/home/claude/tools/lean/bin/lean",
+     "--run",
+     "/home/claude/full-distance-bb-lean/rlt/RLT-HASSANA-001/001B/tools/AxiomAudit.lean",
+     "LeanBB.XorSpace",
+     "LeanBB.Bounds",
+     "LeanBB.BitSums",
+     "LeanBB.Checker",
+     "LeanBB.FastChecker",
+     "LeanBB.Join",
+     "LeanBB.LoadCertificate",
+     "LeanBB.Tree",
+     "LeanBB.LoadLookup",
+     "LeanBB.LoadNat",
+     "LeanBB.Model",
+     "LeanBB.Threshold",
+     "LeanBB.Projection",
+     "LeanBB.Morphisms",
+     "LeanBB.RankThreshold",
+     "TwoGross512.DataX",
+     "TwoGross512.DataZ",
+     "TwoGross512.Sparse",
+     "TwoGross512.LocalCost",
+     "TwoGross512.FiniteRule",
+     "TwoGross512.GroupedReduction",
+     "TwoGross512.LocalReduction",
+     "TwoGross512.RawChecker",
+     "TwoGross512.SymmetryX",
+     "TwoGross512.SymmetryZ"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 10.16,
+    "cpu_s": 10.08,
+    "peak_rss_mib": 3398.7,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "raw_sha256": "01c7754908035105f15da3268563a88b157eaf6fe4e94e5ab7eb2a3ae606c05f"
+  },
+  "L3 axiom identities": {
+   "status": "PASS"
+  },
+  "L4 oxilean replay": {
+   "status": "PASS",
+   "targets": {
+    "PASS": 24
+   }
+  },
+  "L5 nanoda replay": {
+   "status": "PASS",
+   "targets": {
+    "PASS": 24
+   }
+  }
+ },
+ "groups": {
+  "PHYS": {
+   "package": "gross",
+   "export": {
+    "command": [
+     "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+     "PauliBridge.PhysicalDistance",
+     "PauliBridge.PhysicalSupport",
+     "PauliBridge.CouplingReference",
+     "--",
+     "PauliBridge.Physical.branch_failure_iff",
+     "PauliBridge.Physical.distance_exact_of_frame",
+     "PauliBridge.PhysicalSupport.nonzero_branch",
+     "PauliBridge.Coupling.reference_ideal_outputs_zero"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 4.58,
+    "cpu_s": 4.58,
+    "peak_rss_mib": 3342.8,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": "",
+    "sha256": "47f9bbe83c8826ecedc4395ac7341a5277f6e66fa2a4e373b188836685151d0a",
+    "bytes": 61402301
+   },
+   "theorems": {
+    "PauliBridge.Physical.branch_failure_iff": {
+     "statement_digest": "8c25cf816a30b134dc04d3bf36edabe06498642b748fe176142d950aa3a0f496",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 12008,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 12008,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Physical.distance_exact_of_frame": {
+     "statement_digest": "b80ce147d130cd318558174fa76f5cbe2b178df580c24647136e87023e504a1d",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 12011,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 12011,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.PhysicalSupport.nonzero_branch": {
+     "statement_digest": "0627e72367b032b7482e2db7faf999e77dd9731116352528fe69c560636ae9fc",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 11738,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 11738,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Coupling.reference_ideal_outputs_zero": {
+     "statement_digest": "25685233ca28c42807cded01605199f13f86eee5ff8c5fad35d6eb053c6f7511",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 13214,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 13214,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    }
+   },
+   "header": {
+    "exporter": {
+     "name": "lean4export",
+     "version": "3.1.0"
+    },
+    "format": {
+     "version": "3.1.0"
+    },
+    "lean": {
+     "githash": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+     "version": "4.27.0-rc1"
+    }
+   },
+   "declarations": 13401,
+   "duplicate_declarations": [],
+   "engine_runs": {
+    "oxilean": {
+     "command": [
+      "/home/claude/tools/oxi/oxilean-verify",
+      "--quiet",
+      "--no-color",
+      "--limits",
+      "corpus",
+      "--json",
+      "/home/claude/build/work/PHYS.oxilean.json",
+      "--json-full",
+      "/home/claude/build/work/PHYS.ndjson"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 10.96,
+     "cpu_s": 10.92,
+     "peak_rss_mib": 173.8,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 13401,
+     "verdict_counts": {
+      "verified": 13401
+     },
+     "raw_sha256": "d0754064867dd04493b51bab6a0913b1e09b0da10f86df6bce139bd162c4e1e9"
+    },
+    "nanoda": {
+     "command": [
+      "/home/claude/tools/nanoda/rlt-oxi-nanoda-perdecl",
+      "/home/claude/build/work/PHYS.nanoda.cfg"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 4.89,
+     "cpu_s": 4.86,
+     "peak_rss_mib": 80.1,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 14484,
+     "verdict_counts": {
+      "verified": 14484
+     },
+     "raw_sha256": "646cf816a030fdc9a59e3bb30b5fdc3225b55b3a8491934c3deb2f58039e65b4"
+    }
+   }
+  },
+  "FRAME": {
+   "package": "gross",
+   "export": {
+    "command": [
+     "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+     "PauliBridge.CircuitExportCore",
+     "PauliBridge.FrameDistance",
+     "PauliBridge.FastBackward",
+     "PauliBridge.PackedComposition",
+     "--",
+     "PauliBridge.Concrete.Linear.frame_exact_of_projected_export",
+     "PauliBridge.Concrete.Linear.frame_exact_of_export",
+     "PauliBridge.Dual.readout_from_backward",
+     "PauliBridge.Dual.readout_from_fast_backward",
+     "PauliBridge.Concrete.Linear.valid_effect_composition"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 7.49,
+    "cpu_s": 4.13,
+    "peak_rss_mib": 3176.9,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": "",
+    "sha256": "621f67e25b05c0f9528e36d109d284ce97931eea039267d63de86937540da6ec",
+    "bytes": 16925428
+   },
+   "theorems": {
+    "PauliBridge.Concrete.Linear.frame_exact_of_projected_export": {
+     "statement_digest": "38d4ab528aa268425506e1718443d38d462d4da19f688e77f8837b01105eeb69",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1813,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1813,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Concrete.Linear.frame_exact_of_export": {
+     "statement_digest": "880df3cac4a10b6e4eec3fc951ca78dd667cd79f8a9be259a7968e68a844b6d3",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1804,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1804,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Dual.readout_from_backward": {
+     "statement_digest": "cb52eb3493fa55aaceb7fc3a4ba02f87b325697d215c18eb6f8976ee6a0e899b",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3629,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3629,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Dual.readout_from_fast_backward": {
+     "statement_digest": "7b6a4ae3b25496ad2522ea9e2d8c5fa8f8c84bdc6b3f787bb9472cfb3fea8ba7",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3738,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3738,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "PauliBridge.Concrete.Linear.valid_effect_composition": {
+     "statement_digest": "02b43a194e141784252808a811e20da04d0e73ef68e60e3d78ed3761e3e6fde5",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1755,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1755,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    }
+   },
+   "header": {
+    "exporter": {
+     "name": "lean4export",
+     "version": "3.1.0"
+    },
+    "format": {
+     "version": "3.1.0"
+    },
+    "lean": {
+     "githash": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+     "version": "4.27.0-rc1"
+    }
+   },
+   "declarations": 3893,
+   "duplicate_declarations": [],
+   "engine_runs": {
+    "oxilean": {
+     "command": [
+      "/home/claude/tools/oxi/oxilean-verify",
+      "--quiet",
+      "--no-color",
+      "--limits",
+      "corpus",
+      "--json",
+      "/home/claude/build/work/FRAME.oxilean.json",
+      "--json-full",
+      "/home/claude/build/work/FRAME.ndjson"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 1.92,
+     "cpu_s": 1.89,
+     "peak_rss_mib": 54.3,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 3893,
+     "verdict_counts": {
+      "verified": 3893
+     },
+     "raw_sha256": "302a6611591358af5242576bdf0877e4b7e2befc77a39bade6e057f5f3b9c75e"
+    },
+    "nanoda": {
+     "command": [
+      "/home/claude/tools/nanoda/rlt-oxi-nanoda-perdecl",
+      "/home/claude/build/work/FRAME.nanoda.cfg"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 0.92,
+     "cpu_s": 0.87,
+     "peak_rss_mib": 25.5,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 4340,
+     "verdict_counts": {
+      "verified": 4340
+     },
+     "raw_sha256": "d68fb09a182bc9f34669aea6fdf56717d80e5aece0ff28a4a7a9d1f0f9b12058"
+    }
+   }
+  },
+  "CERT": {
+   "package": "gross",
+   "export": {
+    "command": [
+     "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+     "LeanBB.Projection",
+     "LeanBB.FastLiftChecker",
+     "LeanBB.Refinement",
+     "LeanBB.EnumerationThreshold",
+     "LeanBB.RankThreshold",
+     "LeanBB.FastChecker",
+     "--",
+     "LeanBB.transfer_lower_bound",
+     "LeanBB.checkCertificate_sound",
+     "LeanBB.checkFast_impliesCheck",
+     "LeanBB.checkFastLift_sound",
+     "LeanBB.transfer_model_lower_bound",
+     "LeanBB.enumerated_minimum",
+     "LeanBB.checked_rank_threshold"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 2.48,
+    "cpu_s": 2.45,
+    "peak_rss_mib": 3209.6,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": "",
+    "sha256": "59f6a74d156ac9f0bc546e7b88655c02553fd6058d257ffe0c93577dbb378350",
+    "bytes": 12977369
+   },
+   "theorems": {
+    "LeanBB.transfer_lower_bound": {
+     "statement_digest": "a3a7b1792700686a2a3e6b469f59fb565c1b95e87f74e7f778e7610456e3f8f5",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1812,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1812,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.checkCertificate_sound": {
+     "statement_digest": "435ad5c4549400dd7d66cbc492e7af38b5451f8ca0c75c3122e332b150727de4",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2567,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2567,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.checkFast_impliesCheck": {
+     "statement_digest": "4d262ac4d75f6c64cc568708f26fc777849a8a0db077c0cd10b9e76b4597cce3",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2114,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2114,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.checkFastLift_sound": {
+     "statement_digest": "097116f4affb67c7c05c072199d1bdc9d53d348ccb735ff120961ef4c8796a5c",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2068,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2068,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.transfer_model_lower_bound": {
+     "statement_digest": "feb60338641d0fc8a9ccc65beaf09d4dba67d206dc3b4bd6863f3c490ddba11c",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1835,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1835,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.enumerated_minimum": {
+     "statement_digest": "caa535a473c3e6e658fa82e6077e4d53767d86e586985d2cb9c4d3db8ffa5023",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2998,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2998,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "LeanBB.checked_rank_threshold": {
+     "statement_digest": "b166c69bcdefb0f3ca32f3a9bfc6fe0994e7e64bd07f0cb6a6c3f21199fbbbde",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2693,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2693,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    }
+   },
+   "header": {
+    "exporter": {
+     "name": "lean4export",
+     "version": "3.1.0"
+    },
+    "format": {
+     "version": "3.1.0"
+    },
+    "lean": {
+     "githash": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+     "version": "4.27.0-rc1"
+    }
+   },
+   "declarations": 3136,
+   "duplicate_declarations": [],
+   "engine_runs": {
+    "oxilean": {
+     "command": [
+      "/home/claude/tools/oxi/oxilean-verify",
+      "--quiet",
+      "--no-color",
+      "--limits",
+      "corpus",
+      "--json",
+      "/home/claude/build/work/CERT.oxilean.json",
+      "--json-full",
+      "/home/claude/build/work/CERT.ndjson"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 1.72,
+     "cpu_s": 1.69,
+     "peak_rss_mib": 42.5,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 3136,
+     "verdict_counts": {
+      "verified": 3136
+     },
+     "raw_sha256": "e1328b742055828e8c777f934dbd80075dddedebc5c2ad95a7a677f90360e4fa"
+    },
+    "nanoda": {
+     "command": [
+      "/home/claude/tools/nanoda/rlt-oxi-nanoda-perdecl",
+      "/home/claude/build/work/CERT.nanoda.cfg"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 0.87,
+     "cpu_s": 0.85,
+     "peak_rss_mib": 19.5,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 3540,
+     "verdict_counts": {
+      "verified": 3540
+     },
+     "raw_sha256": "3c2181c2ad33cc229cbf56153362e886fe2bc60abf029bbc639317737a7ceafb"
+    }
+   }
+  },
+  "COST": {
+   "package": "two_gross",
+   "export": {
+    "command": [
+     "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+     "TwoGross512.GroupedReduction",
+     "TwoGross512.RawChecker",
+     "TwoGross512.LocalReduction",
+     "--",
+     "TwoGross512.LocalRule.group_cost",
+     "TwoGross512.LocalRule.reduce_block",
+     "TwoGross512.grouped_reduce",
+     "TwoGross512.sparseColumnCheck_some"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 1.82,
+    "cpu_s": 1.81,
+    "peak_rss_mib": 1782.8,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": "",
+    "sha256": "b8711a93af9b4a1815b2a22edcd802fec8bfc61d3ee20e6bd9497f63573df59c",
+    "bytes": 15694167
+   },
+   "theorems": {
+    "TwoGross512.LocalRule.group_cost": {
+     "statement_digest": "490c0375a7a64c2b7b190d1869695188f4fb566c7222bdfc5996f013a63e3496",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1750,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1750,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.LocalRule.reduce_block": {
+     "statement_digest": "d44d4d21796076f9c2c8216498a3630cc52cbd0413ea552a13db3abb39791899",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2047,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2047,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.grouped_reduce": {
+     "statement_digest": "e5de365a11998b881716cb512a055b0998bb164e7d7e9996c41df1cad817a648",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3418,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3418,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.sparseColumnCheck_some": {
+     "statement_digest": "e4d05e1d6206c7513d3919ca6e44262317646e8edc68a2b5bf95480a2e57494c",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3448,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 3448,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    }
+   },
+   "header": {
+    "exporter": {
+     "name": "lean4export",
+     "version": "3.1.0"
+    },
+    "format": {
+     "version": "3.1.0"
+    },
+    "lean": {
+     "githash": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+     "version": "4.27.0-rc1"
+    }
+   },
+   "declarations": 3627,
+   "duplicate_declarations": [],
+   "engine_runs": {
+    "oxilean": {
+     "command": [
+      "/home/claude/tools/oxi/oxilean-verify",
+      "--quiet",
+      "--no-color",
+      "--limits",
+      "corpus",
+      "--json",
+      "/home/claude/build/work/COST.oxilean.json",
+      "--json-full",
+      "/home/claude/build/work/COST.ndjson"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 1.72,
+     "cpu_s": 1.71,
+     "peak_rss_mib": 43.9,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 3627,
+     "verdict_counts": {
+      "verified": 3627
+     },
+     "raw_sha256": "887afd87ab7f1e2a61c87b4db7aace1488e44c0e07741591a6bf9755cf27f1e1"
+    },
+    "nanoda": {
+     "command": [
+      "/home/claude/tools/nanoda/rlt-oxi-nanoda-perdecl",
+      "/home/claude/build/work/COST.nanoda.cfg"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 0.77,
+     "cpu_s": 0.76,
+     "peak_rss_mib": 24.3,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 4030,
+     "verdict_counts": {
+      "verified": 4030
+     },
+     "raw_sha256": "3652b58512aaa9436d29bebe207c86e58ab28e21c1bead102eb6c486995b8c37"
+    }
+   }
+  },
+  "SYM": {
+   "package": "two_gross",
+   "export": {
+    "command": [
+     "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+     "TwoGross512.SymmetryX",
+     "TwoGross512.SymmetryZ",
+     "--",
+     "TwoGross512.SymmetryX.distance18_of_two_checks",
+     "TwoGross512.SymmetryZ.distance18_of_two_checks",
+     "TwoGross512.DataX.modelSound",
+     "TwoGross512.DataZ.modelSound"
+    ],
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 1.62,
+    "cpu_s": 1.61,
+    "peak_rss_mib": 1712.4,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": "",
+    "sha256": "2446c74413a80be180d813bbb29dd1e9338682a65477dfe0593babdebd9a385e",
+    "bytes": 11009220
+   },
+   "theorems": {
+    "TwoGross512.SymmetryX.distance18_of_two_checks": {
+     "statement_digest": "84490370743b6f62e4e53e78d2c585b4da2c2b3952a7661d67ecd57234f451d0",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2638,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2638,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.SymmetryZ.distance18_of_two_checks": {
+     "statement_digest": "cd0a64a8f4a54f322137fbdaf926ee1ed5e8ef864a93255f7c1c340af40b9605",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2638,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 2638,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.DataX.modelSound": {
+     "statement_digest": "565e010e672fad9fc8bf74eae5a03582c3029971b15888c1ff7b5d0c3eb08c8a",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1668,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1668,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    },
+    "TwoGross512.DataZ.modelSound": {
+     "statement_digest": "72a7c230738a7ff3a52aa631fc762be85ce7973eb3dd3de75f3198f36af32cfc",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "axiom_names_permitted": true,
+     "axiom_identities_equal_reference": true,
+     "dependency_completeness": "NOT_ASSESSED (RV-DEV-018; Lean 4.27.0-rc1 unregistered)",
+     "engines": {
+      "oxilean": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1668,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      },
+      "nanoda": {
+       "verdict": "PASS",
+       "local": "verified",
+       "closure_declarations": 1668,
+       "not_verified": {},
+       "not_verified_count": 0,
+       "missing_from_export": []
+      }
+     }
+    }
+   },
+   "header": {
+    "exporter": {
+     "name": "lean4export",
+     "version": "3.1.0"
+    },
+    "format": {
+     "version": "3.1.0"
+    },
+    "lean": {
+     "githash": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+     "version": "4.27.0-rc1"
+    }
+   },
+   "declarations": 2681,
+   "duplicate_declarations": [],
+   "engine_runs": {
+    "oxilean": {
+     "command": [
+      "/home/claude/tools/oxi/oxilean-verify",
+      "--quiet",
+      "--no-color",
+      "--limits",
+      "corpus",
+      "--json",
+      "/home/claude/build/work/SYM.oxilean.json",
+      "--json-full",
+      "/home/claude/build/work/SYM.ndjson"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 13.17,
+     "cpu_s": 13.11,
+     "peak_rss_mib": 281.1,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 2681,
+     "verdict_counts": {
+      "verified": 2681
+     },
+     "raw_sha256": "61ad2068aca5f2516544c7b57a62b9c739bf1ae34eb6d07f477069eec80f2e75"
+    },
+    "nanoda": {
+     "command": [
+      "/home/claude/tools/nanoda/rlt-oxi-nanoda-perdecl",
+      "/home/claude/build/work/SYM.nanoda.cfg"
+     ],
+     "exit": 0,
+     "timed_out": false,
+     "wall_s": 35.91,
+     "cpu_s": 35.87,
+     "peak_rss_mib": 1128.3,
+     "limit_s": 7200.0,
+     "limit_data_gib": 6.0,
+     "stderr_tail": "",
+     "rows": 3023,
+     "verdict_counts": {
+      "verified": 3023
+     },
+     "raw_sha256": "76f868edd7ceac11a400af4e46565479d299328e6cc6b2ffe74d4a93c93901e5"
+    }
+   }
+  }
+ },
+ "controls": {
+  "RLTCtl10 compile": {
+   "outcome": "RECORDED",
+   "exit": 1
+  },
+  "RLTCtl11 compile": {
+   "outcome": "RECORDED",
+   "exit": 1
+  },
+  "N10": {
+   "outcome": "UNEXPECTED",
+   "why": "export failed"
+  },
+  "N11a": {
+   "outcome": "UNEXPECTED",
+   "axioms": [],
+   "engines": {
+    "oxilean": "INCOMPLETE",
+    "nanoda": "INCOMPLETE"
+   },
+   "rule": "an axiom outside the three permitted names refuses the theorem, whatever the kernels say"
+  },
+  "N11b": {
+   "outcome": "AS_EXPECTED",
+   "rule": "same axiom name, different statement: identity differs"
+  },
+  "N12": {
+   "outcome": "AS_EXPECTED",
+   "rule": "a record is refused once its source digest differs"
+  },
+  "N13": {
+   "outcome": "AS_EXPECTED",
+   "rule": "H2 needs a statement about circuit bytes; H2-F has none"
+  },
+  "N19 FRAME": {
+   "outcome": "AS_EXPECTED",
+   "target": "PauliBridge.Concrete.Linear.frame_exact_of_export",
+   "engines": {
+    "oxilean": [
+     "REJECTED",
+     "rejected"
+    ],
+    "nanoda": [
+     "REJECTED",
+     "rejected"
+    ]
+   }
+  },
+  "N19 CERT": {
+   "outcome": "AS_EXPECTED",
+   "target": "LeanBB.checkCertificate_sound",
+   "engines": {
+    "oxilean": [
+     "REJECTED",
+     "rejected"
+    ],
+    "nanoda": [
+     "REJECTED",
+     "rejected"
+    ]
+   }
+  }
+ },
+ "axiom_reference": {
+  "export": {
+   "command": [
+    "/home/claude/tools/lean4export-310/.lake/build/bin/lean4export",
+    "Init",
+    "--",
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "exit": 0,
+   "timed_out": false,
+   "wall_s": 0.47,
+   "cpu_s": 0.43,
+   "peak_rss_mib": 700.1,
+   "limit_s": 7200.0,
+   "limit_data_gib": 6.0,
+   "stderr_tail": "",
+   "sha256": "17cfab482d1c57a09487a50062c5fdb10f464f14c01bffe68a870cc551a4079e",
+   "bytes": 13043
+  },
+  "identities": {
+   "propext": [
+    "89a4e867d3f13c9064ae0ff48ca9b7c4",
+    "c8544c7522f6adc2e6e5723029d7bab984f504446f210ad973d8940253c7be53"
+   ],
+   "Classical.choice": [
+    "a37652cfde599198ff6ca64638073162",
+    "38d0a831bf1ec27b045ffd149c5a329d87e3e88102474d713e4204f0c1471fcc"
+   ],
+   "Quot.sound": [
+    "a4f60c30641b33488931af41abdb59f6",
+    "7c2bd69442699fd45497b5cf0c52ed771667760d9a32dc9f5639d6cb2683909a"
+   ]
+  }
+ }
+}

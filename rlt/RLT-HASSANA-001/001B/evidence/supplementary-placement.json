@@ -1,0 +1,46 @@
+{
+ "gross-X": {
+  "tick_lines": 67,
+  "layers_by_C8": 68,
+  "operations_after_last_tick": true,
+  "idle_allocated_with_noise": 11232,
+  "idle_allocated_without_noise": 0,
+  "idle_unallocated_with_noise": 0,
+  "idle_unallocated_without_noise": 576,
+  "alternatives_at_unallocated_idle": 0,
+  "of_those_with_zero_effect": 0
+ },
+ "gross-Z": {
+  "tick_lines": 67,
+  "layers_by_C8": 68,
+  "operations_after_last_tick": true,
+  "idle_allocated_with_noise": 11232,
+  "idle_allocated_without_noise": 0,
+  "idle_unallocated_with_noise": 0,
+  "idle_unallocated_without_noise": 576,
+  "alternatives_at_unallocated_idle": 0,
+  "of_those_with_zero_effect": 0
+ },
+ "two_gross-X": {
+  "tick_lines": 512,
+  "layers_by_C8": 512,
+  "operations_after_last_tick": false,
+  "idle_allocated_with_noise": 157248,
+  "idle_allocated_without_noise": 0,
+  "idle_unallocated_with_noise": 2304,
+  "idle_unallocated_without_noise": 0,
+  "alternatives_at_unallocated_idle": 6912,
+  "of_those_with_zero_effect": 6912
+ },
+ "two_gross-Z": {
+  "tick_lines": 512,
+  "layers_by_C8": 512,
+  "operations_after_last_tick": false,
+  "idle_allocated_with_noise": 157248,
+  "idle_allocated_without_noise": 0,
+  "idle_unallocated_with_noise": 2304,
+  "idle_unallocated_without_noise": 0,
+  "alternatives_at_unallocated_idle": 6912,
+  "of_those_with_zero_effect": 6912
+ }
+}

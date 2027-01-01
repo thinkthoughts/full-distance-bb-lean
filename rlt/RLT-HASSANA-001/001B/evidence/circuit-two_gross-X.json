@@ -1,0 +1,224 @@
+{
+ "subject": "two_gross-X",
+ "circuit_sha256": "3ca529f3877037a5bb3058a9e1f97c67a44f022dfcf53b2962a77b7d946b0643",
+ "obligations": {
+  "A0 bytes": {
+   "status": "PASS"
+  },
+  "A1 parse and census": {
+   "status": "PASS",
+   "observed": [
+    576,
+    15552,
+    12,
+    15840,
+    243072,
+    1287936
+   ],
+   "order": "qubits, detectors, observables, records, locations, alternatives"
+  },
+  "A2 noise placement (C8)": {
+   "status": "FAIL",
+   "layers": 512,
+   "violations": 2304,
+   "first": [
+    [
+     0,
+     334,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     335,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     336,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     337,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     338,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     339,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     340,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     341,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     342,
+     "idle noise on an unallocated qubit"
+    ],
+    [
+     0,
+     343,
+     "idle noise on an unallocated qubit"
+    ]
+   ],
+   "allocated_at_end": 0
+  },
+  "A3 noiseless outputs deterministic and zero (C10)": {
+   "status": "PASS",
+   "violations": 0,
+   "first": []
+  },
+  "A4 backward equals forward for every generator": {
+   "status": "PASS",
+   "generators": 972288
+  },
+  "E complete column effects derived (RLT side)": {
+   "status": "PASS",
+   "alternatives": 1287936,
+   "zero_effect_alternatives": 44259,
+   "nonzero_alternatives": 1243677,
+   "distinct_nonzero_columns": 268942,
+   "columns_sha256": "fdc3005429e802d2aba608c4337a43a5d02b9b921215159347fc23d40eaea15a",
+   "alternative_to_column_map_sha256": "c43ac5e2d78c3d3d71ceb3154cb8d3fe81bf4648bec8fc171d2a438d37752073",
+   "single_faults_flipping_a_logical_silently": 0,
+   "distinct_syndromes": 268942,
+   "pairs_of_columns_with_equal_syndrome": 0,
+   "max_detectors_in_a_column": 11
+  },
+  "E-cmp column-by-column comparison with the Lean table": {
+   "status": "BLOCKED",
+   "why": "RawX/RawZ and grossX/grossZ model data are withheld"
+  },
+  "N aggregate column count": {
+   "status": "PASS",
+   "observed": 268942,
+   "publisher": 268942,
+   "scope": "equality of two integers; supports no claim about individual columns"
+  },
+  "E5 no silent logical of cost 1 or 2": {
+   "status": "PASS"
+  },
+  "W Lean witness literal (column indices)": {
+   "status": "BLOCKED",
+   "why": "index-to-column table is withheld"
+  },
+  "W legal physical witness: dataset failure file": {
+   "status": "PASS",
+   "verdict": "witness",
+   "cost": 18,
+   "fired_detectors": [],
+   "flipped_observables": [
+    0,
+    2,
+    5,
+    6,
+    9
+   ],
+   "sampled_state_branches": 2,
+   "branches_agree": true,
+   "kinds": [
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2"
+   ],
+   "publisher_observables_match": true
+  },
+  "A5 noiseless sampled branch is silent": {
+   "status": "PASS"
+  },
+  "A6 code, observables and final checks (C12)": {
+   "status": "PASS",
+   "data_prepared_and_read_in_memory_basis": true,
+   "observables_use_only_final_data_readout": true,
+   "conventions": {
+    "plus": {
+     "checks_commute": true,
+     "k": 12,
+     "observables_commute_with_opposite_checks": true,
+     "observables_independent_modulo_checks": 12,
+     "final_detector_data_parts": 144,
+     "final_detector_parts_in_check_space": true,
+     "final_detector_parts_rank": 138,
+     "check_rank": 138
+    },
+    "minus": {
+     "checks_commute": true,
+     "k": 12,
+     "observables_commute_with_opposite_checks": false,
+     "observables_independent_modulo_checks": 12,
+     "final_detector_data_parts": 144,
+     "final_detector_parts_in_check_space": false,
+     "final_detector_parts_rank": 138,
+     "check_rank": 138
+    }
+   }
+  },
+  "S diagnostic: Stim column set equals RLT column set": {
+   "status": "PASS",
+   "stim": "1.16.0",
+   "stim_columns": 268942,
+   "only_stim": 0,
+   "only_rlt": 0
+  }
+ },
+ "controls": {
+  "N7 dataset failure file": {
+   "outcome": "AS_EXPECTED",
+   "verdicts": [
+    "detector fires"
+   ]
+  },
+  "N6": {
+   "outcome": "AS_EXPECTED",
+   "source": "constructed"
+  },
+  "N16": {
+   "outcome": "AS_EXPECTED"
+  },
+  "N17": {
+   "outcome": "AS_EXPECTED",
+   "rule": "a failure file binds to one circuit hash"
+  },
+  "N1": {
+   "outcome": "AS_EXPECTED",
+   "rule": "refused at the hash boundary"
+  }
+ },
+ "timings_s": {
+  "parsed": 0.4,
+  "backward": 0.6,
+  "forward": 211.5,
+  "columns": 222.0,
+  "witnesses": 227.5,
+  "stim": 232.7,
+  "done": 232.7
+ },
+ "peak_rss_mib": 2400.5
+}

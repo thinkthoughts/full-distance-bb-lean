@@ -1,0 +1,120 @@
+{
+ "gross": {
+  "theorems": 1472,
+  "export_bytes": 74520075,
+  "declarations": 16070,
+  "duplicates": [],
+  "runs": {
+   "export": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 10.3,
+    "cpu_s": 6.96,
+    "peak_rss_mib": 3233.1,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "oxilean": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 14.63,
+    "cpu_s": 14.6,
+    "peak_rss_mib": 199.5,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "nanoda": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 6.2,
+    "cpu_s": 6.18,
+    "peak_rss_mib": 94.4,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   }
+  },
+  "verdicts": {
+   "oxilean": {
+    "targets": {
+     "PASS": 1472
+    },
+    "not_pass": []
+   },
+   "nanoda": {
+    "targets": {
+     "PASS": 1472
+    },
+    "not_pass": []
+   }
+  },
+  "axioms_seen": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "axiom_identities_equal_reference": true,
+  "dependency_completeness": "NOT_ASSESSED"
+ },
+ "two_gross": {
+  "theorems": 359,
+  "export_bytes": 20619978,
+  "declarations": 4525,
+  "duplicates": [],
+  "runs": {
+   "export": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 2.17,
+    "cpu_s": 2.12,
+    "peak_rss_mib": 1791.1,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "oxilean": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 14.98,
+    "cpu_s": 14.93,
+    "peak_rss_mib": 286.5,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   },
+   "nanoda": {
+    "exit": 0,
+    "timed_out": false,
+    "wall_s": 38.23,
+    "cpu_s": 38.2,
+    "peak_rss_mib": 1139.0,
+    "limit_s": 7200.0,
+    "limit_data_gib": 6.0,
+    "stderr_tail": ""
+   }
+  },
+  "verdicts": {
+   "oxilean": {
+    "targets": {
+     "PASS": 359
+    },
+    "not_pass": []
+   },
+   "nanoda": {
+    "targets": {
+     "PASS": 359
+    },
+    "not_pass": []
+   }
+  },
+  "axioms_seen": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "axiom_identities_equal_reference": true,
+  "dependency_completeness": "NOT_ASSESSED"
+ }
+}

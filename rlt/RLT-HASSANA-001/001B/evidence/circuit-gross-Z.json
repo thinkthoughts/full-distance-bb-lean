@@ -1,0 +1,200 @@
+{
+ "subject": "gross-Z",
+ "circuit_sha256": "fbfce213187535891d259c13d7c586227fed6c88f779516714b667ca0a98ceb4",
+ "obligations": {
+  "A0 bytes": {
+   "status": "PASS"
+  },
+  "A1 parse and census": {
+   "status": "PASS",
+   "observed": [
+    432,
+    1728,
+    12,
+    1872,
+    21888,
+    141120
+   ],
+   "order": "qubits, detectors, observables, records, locations, alternatives"
+  },
+  "A2 noise placement (C8)": {
+   "status": "FAIL",
+   "layers": 68,
+   "violations": 0,
+   "first": [],
+   "allocated_at_end": 0
+  },
+  "A3 noiseless outputs deterministic and zero (C10)": {
+   "status": "PASS",
+   "violations": 0,
+   "first": []
+  },
+  "A4 backward equals forward for every generator": {
+   "status": "PASS",
+   "generators": 87552
+  },
+  "E complete column effects derived (RLT side)": {
+   "status": "PASS",
+   "alternatives": 141120,
+   "zero_effect_alternatives": 6408,
+   "nonzero_alternatives": 134712,
+   "distinct_nonzero_columns": 44352,
+   "columns_sha256": "05a7c655e33f293a7a19572ec1ec9e8127d696ee2b5483f028ffb2e287bc9ab5",
+   "alternative_to_column_map_sha256": "26a86175e51782dfd93d48e3c0a0473d901b8345981b8e1eb4dc75158c02d27e",
+   "single_faults_flipping_a_logical_silently": 0,
+   "distinct_syndromes": 44352,
+   "pairs_of_columns_with_equal_syndrome": 0,
+   "max_detectors_in_a_column": 10
+  },
+  "E-cmp column-by-column comparison with the Lean table": {
+   "status": "BLOCKED",
+   "why": "RawX/RawZ and grossX/grossZ model data are withheld"
+  },
+  "N aggregate column count": {
+   "status": "PASS",
+   "observed": 44352,
+   "publisher": 44352,
+   "scope": "equality of two integers; supports no claim about individual columns"
+  },
+  "E5 no silent logical of cost 1 or 2": {
+   "status": "PASS"
+  },
+  "W legal physical witness: dataset failure file": {
+   "status": "PASS",
+   "verdict": "witness",
+   "cost": 12,
+   "fired_detectors": [],
+   "flipped_observables": [
+    0,
+    1,
+    3,
+    7,
+    8,
+    9
+   ],
+   "sampled_state_branches": 4,
+   "branches_agree": true,
+   "kinds": [
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "X_ERROR",
+    "X_ERROR"
+   ],
+   "publisher_observables_match": true
+  },
+  "W legal physical witness: Lean FullZBase literal": {
+   "status": "PASS",
+   "verdict": "witness",
+   "cost": 12,
+   "fired_detectors": [],
+   "flipped_observables": [
+    0,
+    1,
+    3,
+    7,
+    8,
+    9
+   ],
+   "sampled_state_branches": 4,
+   "branches_agree": true,
+   "kinds": [
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "DEPOLARIZE2",
+    "X_ERROR",
+    "X_ERROR"
+   ]
+  },
+  "A5 noiseless sampled branch is silent": {
+   "status": "PASS"
+  },
+  "A6 code, observables and final checks (C12)": {
+   "status": "PASS",
+   "data_prepared_and_read_in_memory_basis": true,
+   "observables_use_only_final_data_readout": true,
+   "conventions": {
+    "plus": {
+     "checks_commute": true,
+     "k": 12,
+     "observables_commute_with_opposite_checks": true,
+     "observables_independent_modulo_checks": 12,
+     "final_detector_data_parts": 72,
+     "final_detector_parts_in_check_space": true,
+     "final_detector_parts_rank": 66,
+     "check_rank": 66
+    },
+    "minus": {
+     "checks_commute": true,
+     "k": 12,
+     "observables_commute_with_opposite_checks": false,
+     "observables_independent_modulo_checks": 12,
+     "final_detector_data_parts": 72,
+     "final_detector_parts_in_check_space": false,
+     "final_detector_parts_rank": 66,
+     "check_rank": 66
+    }
+   }
+  },
+  "S diagnostic: Stim column set equals RLT column set": {
+   "status": "PASS",
+   "stim": "1.16.0",
+   "stim_columns": 44352,
+   "only_stim": 0,
+   "only_rlt": 0
+  }
+ },
+ "controls": {
+  "N7 dataset failure file": {
+   "outcome": "AS_EXPECTED",
+   "verdicts": [
+    "detector fires"
+   ]
+  },
+  "N7 Lean FullZBase literal": {
+   "outcome": "AS_EXPECTED",
+   "verdicts": [
+    "detector fires"
+   ]
+  },
+  "N6": {
+   "outcome": "AS_EXPECTED",
+   "source": "constructed"
+  },
+  "N16": {
+   "outcome": "AS_EXPECTED"
+  },
+  "N17": {
+   "outcome": "AS_EXPECTED",
+   "rule": "a failure file binds to one circuit hash"
+  },
+  "N1": {
+   "outcome": "AS_EXPECTED",
+   "rule": "refused at the hash boundary"
+  }
+ },
+ "timings_s": {
+  "parsed": 0.0,
+  "backward": 0.0,
+  "forward": 2.1,
+  "columns": 2.5,
+  "witnesses": 3.8,
+  "stim": 4.3,
+  "done": 4.3
+ },
+ "peak_rss_mib": 167.3
+}
