@@ -1,0 +1,12 @@
+{
+ "PHYS": {"package": "gross", "modules": ["PauliBridge.PhysicalDistance", "PauliBridge.PhysicalSupport", "PauliBridge.CouplingReference"],
+  "theorems": ["PauliBridge.Physical.branch_failure_iff", "PauliBridge.Physical.distance_exact_of_frame", "PauliBridge.PhysicalSupport.nonzero_branch", "PauliBridge.Coupling.reference_ideal_outputs_zero"]},
+ "FRAME": {"package": "gross", "modules": ["PauliBridge.CircuitExportCore", "PauliBridge.FrameDistance", "PauliBridge.FastBackward", "PauliBridge.PackedComposition"],
+  "theorems": ["PauliBridge.Concrete.Linear.frame_exact_of_projected_export", "PauliBridge.Concrete.Linear.frame_exact_of_export", "PauliBridge.Dual.readout_from_backward", "PauliBridge.Dual.readout_from_fast_backward", "PauliBridge.Concrete.Linear.valid_effect_composition"]},
+ "CERT": {"package": "gross", "modules": ["LeanBB.Projection", "LeanBB.FastLiftChecker", "LeanBB.Refinement", "LeanBB.EnumerationThreshold", "LeanBB.RankThreshold", "LeanBB.FastChecker"],
+  "theorems": ["LeanBB.transfer_lower_bound", "LeanBB.checkCertificate_sound", "LeanBB.checkFast_impliesCheck", "LeanBB.checkFastLift_sound", "LeanBB.transfer_model_lower_bound", "LeanBB.enumerated_minimum", "LeanBB.checked_rank_threshold"]},
+ "COST": {"package": "two_gross", "modules": ["TwoGross512.GroupedReduction", "TwoGross512.RawChecker", "TwoGross512.LocalReduction"],
+  "theorems": ["TwoGross512.LocalRule.group_cost", "TwoGross512.LocalRule.reduce_block", "TwoGross512.grouped_reduce", "TwoGross512.sparseColumnCheck_some"]},
+ "SYM": {"package": "two_gross", "modules": ["TwoGross512.SymmetryX", "TwoGross512.SymmetryZ"],
+  "theorems": ["TwoGross512.SymmetryX.distance18_of_two_checks", "TwoGross512.SymmetryZ.distance18_of_two_checks", "TwoGross512.DataX.modelSound", "TwoGross512.DataZ.modelSound"]}
+}

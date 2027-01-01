@@ -1,0 +1,10 @@
+{
+ "gross": {"folder": "gross_d12_432q", "distance": 12, "layers": 67, "samples": 4,
+  "sha256": {"X": "499213d69c0d5fadaefb9ce447d697aca5062c21babcfebec9c2cbe0fc37fe91", "Z": "fbfce213187535891d259c13d7c586227fed6c88f779516714b667ca0a98ceb4"},
+  "census": [432, 1728, 12, 1872, 21888, 141120], "columns": {"X": 44352, "Z": 44352},
+  "code": {"l": 12, "m": 6, "A": [[3, 0], [0, 1], [0, 2]], "B": [[0, 3], [1, 0], [2, 0]]}},
+ "two_gross": {"folder": "two_gross_d18_576q_512layers", "distance": 18, "layers": 512, "samples": 2,
+  "sha256": {"X": "3ca529f3877037a5bb3058a9e1f97c67a44f022dfcf53b2962a77b7d946b0643", "Z": "3672a5c7f359bf5718f89c5cc1b77b4922ce6c4b493b306c8f39ae6bdb6eb179"},
+  "census": [576, 15552, 12, 15840, 243072, 1287936], "columns": {"X": 268942, "Z": 267146},
+  "code": {"l": 12, "m": 12, "A": [[3, 0], [0, 2], [0, 7]], "B": [[0, 3], [1, 0], [2, 0]]}}
+}

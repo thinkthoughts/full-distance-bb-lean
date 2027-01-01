@@ -1,0 +1,27 @@
+{
+ "frozen": "2027-01-01, before 001B execution",
+ "rule": "AS_EXPECTED or UNEXPECTED is recorded for each; an UNEXPECTED negative control holds the obligations it guards",
+ "executed_in_001B": {
+  "N1": {"mutation": "first DEPOLARIZE2 argument 0.001 to 0.002", "boundary": "file hash", "expected": "refused"},
+  "N3": {"mutation": "swap control and target of the first CX pair", "boundary": "determinism or column digest", "expected": "random output or changed columns", "on": ["gross-X"]},
+  "N4": {"mutation": "drop the last record of the first detector that has two or more", "boundary": "determinism or column digest", "expected": "random output or changed columns", "on": ["gross-X"]},
+  "N5": {"mutation": "drop the first pair of the first DEPOLARIZE2", "boundary": "placement audit and location count", "expected": "placement violation and one location fewer", "on": ["gross-X"]},
+  "N6": {"mutation": "one two-qubit Pauli entered as two faults", "boundary": "witness legality", "expected": "repeated location"},
+  "N7": {"mutation": "each single fault removed from each physical witness", "boundary": "witness judge at cost d-1", "expected": "never a witness; a witness here would contradict the registered distance"},
+  "N10": {"mutation": "frame_exact_of_projected_export restated with only its lower half", "boundary": "statement digest", "expected": "refused, with kernels accepting the proof"},
+  "N11a": {"mutation": "axiom RLTCtl.propext : 0 = 1", "boundary": "axiom names", "expected": "refused, with kernels accepting the proof"},
+  "N11b": {"mutation": "genuine name propext with another statement in the export", "boundary": "axiom identity", "expected": "refused"},
+  "N12": {"mutation": "comment added to a source after its record was made", "boundary": "freshness check", "expected": "refused"},
+  "N13": {"mutation": "two-gross column theorem offered for H2", "boundary": "statement text", "expected": "refused"},
+  "N16": {"mutation": "Z code at an X_ERROR location", "boundary": "witness legality", "expected": "refused"},
+  "N17": {"mutation": "failure file of the other basis", "boundary": "circuit hash binding", "expected": "refused"},
+  "N18": {"mutation": "two adjacent detector lines exchanged", "boundary": "N against E", "expected": "same column count, different column digest", "on": ["gross-X"]},
+  "N19": {"mutation": "a target's proof replaced by another target's proof, in the FRAME and CERT exports", "boundary": "both kernels", "expected": "target rejected by both"},
+  "P1": {"mutation": "first two pairs of a CX line exchanged", "boundary": "column digest", "expected": "same columns, different bytes", "on": ["gross-X"]},
+  "P2": {"mutation": "none: dataset and Lean gross witnesses are different sets", "boundary": "witness judge", "expected": "both accepted", "on": ["gross-X"]}
+ },
+ "waiting": {
+  "N2": "001B-3, gross bundles", "N8": "001B-4, two-gross bundles", "N9": "001B-3 and 001B-4, bundles",
+  "N14": "001C, cultivation package", "N15": "001C, cultivation package"
+ }
+}
