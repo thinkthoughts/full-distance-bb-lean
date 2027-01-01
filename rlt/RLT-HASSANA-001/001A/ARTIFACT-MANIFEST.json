@@ -1,0 +1,3382 @@
+{
+ "schema": "rlt-hassana-001a-artifact-manifest/1",
+ "phase": "RLT-HASSANA-001A",
+ "developer_output": true,
+ "independent_acceptance": "NOT_RUN",
+ "evidence_classes": {
+  "independent_observation": "computed here from acquired bytes: hashes, sizes, text counts, comparisons, import reachability",
+  "publisher_reported": "copied from upstream records: receipts, axioms, timings, recorded sizes, theorem status",
+  "status_words": "MATCH/DIFFERS compare bytes; ABSENT means the record has no such field; UNLISTED means no record covers the file; MISSING means absent from every public artifact acquired"
+ },
+ "subjects": {
+  "git": {
+   "upstream": "https://github.com/leochlon/full-distance-bb-lean",
+   "commit": "7583c7b356fb837e9d3c5e14358b39ad2acf2207",
+   "tree": "6a927a1821659b31fd57f7d635fa02fd2d65b3af",
+   "phase_base_commit": "23c39541caba70ddd4846d8c9593cc116258b7fd",
+   "upstream_paths_changed_between_subject_and_base": [],
+   "license": "CC BY-NC 4.0"
+  },
+  "dataset": {
+   "repository": "leochl/full-distance-bb-circuits",
+   "revision": "e276eced5f7669fec8c98246bdf7e214f78ffada",
+   "license": "CC BY-NC 4.0",
+   "included_in_this_commit": false
+  },
+  "manuscript": {
+   "file": "Chlon_2026_Proof_Gated_Agents_Full_Distance_QEC_Circuits.pdf",
+   "record": 25296188,
+   "doi": "10.5281/zenodo.25296188",
+   "bytes": 639668,
+   "sha256": "e4f0ca316d403f34dbfe453ae77d6bd23b2d6ae4e0938519039a85e933a783c4",
+   "md5": "63b66482d2c5ee0b8cd91f4e1190967c",
+   "starts_with_pdf_header": true,
+   "publisher_md5": "MATCH",
+   "deposit_file_count": 1,
+   "license": "cc-by-4.0",
+   "included_in_this_commit": false
+  }
+ },
+ "summary": {
+  "git_files": 158,
+  "git_bytes": 34654693,
+  "git_publisher_record": {
+   "DIFFERS": 2,
+   "MATCH": 139,
+   "UNLISTED": 17
+  },
+  "git_modes": {
+   "100644": 158
+  },
+  "dataset_files": 50,
+  "dataset_bytes": 234354353,
+  "dataset_publisher_SHA256SUMS": {
+   "MATCH": 46,
+   "UNLISTED": 4
+  },
+  "dataset_platform_object_id": {
+   "MATCH": 50
+  },
+  "dataset_index_rows": 21,
+  "dataset_index_sha256_matches": 21,
+  "withheld_files_used_by_final_builds": 134030,
+  "withheld_bytes_used_by_final_builds": 687692922,
+  "withheld_files_all": 143582,
+  "withheld_bytes_all": 774373393
+ },
+ "circuits": [
+  {
+   "subject": "gross X",
+   "file": "gross_d12_432q/X.stim",
+   "independently_computed_sha256": "499213d69c0d5fadaefb9ce447d697aca5062c21babcfebec9c2cbe0fc37fe91",
+   "publisher_records": {
+    "gross/CERTIFIED.json": "MATCH",
+    "dataset SHA256SUMS": "MATCH",
+    "dataset circuits.parquet": "MATCH",
+    "dataset X_failure.json": "MATCH",
+    "manifest entry gross/provenance/gross_X/circuit.stim": "MATCH",
+    "gross/CERTIFICATION_MANIFEST.json": "MATCH",
+    "gross/GROSS_X_CERTIFIED.json": "MATCH",
+    "gross/PAULI_END_TO_END_AUDIT.json": "MATCH"
+   },
+   "static_counts": {
+    "bytes": 247009,
+    "ends_with_newline": false,
+    "instruction_lines": 2081,
+    "instruction_names": [
+     "CX",
+     "DEPOLARIZE1",
+     "DEPOLARIZE2",
+     "DETECTOR",
+     "M",
+     "MX",
+     "OBSERVABLE_INCLUDE",
+     "R",
+     "RX",
+     "TICK",
+     "X_ERROR",
+     "Z_ERROR"
+    ],
+    "qubits": 432,
+    "max_qubit_index": 431,
+    "tick_lines": 67,
+    "cnots": 6912,
+    "resets": 1872,
+    "measurement_records": 1872,
+    "detectors": 1728,
+    "observables": 12,
+    "noise_locations": 21888,
+    "noise_locations_by_channel": {
+     "DEPOLARIZE1": 11232,
+     "DEPOLARIZE2": 6912,
+     "X_ERROR": 1728,
+     "Z_ERROR": 2016
+    },
+    "physical_alternatives": 141120,
+    "noise_arguments": [
+     "0.001"
+    ]
+   },
+   "failure_set_static_check": {
+    "declared_circuit_sha256_matches_bytes": true,
+    "declared_fault_count": 12,
+    "listed_faults": 12,
+    "distinct_locations": 12,
+    "each_fault_names_an_allowed_alternative": true,
+    "location_pauli_pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      55,
+      2
+     ],
+     [
+      58,
+      2
+     ],
+     [
+      121,
+      2
+     ],
+     [
+      124,
+      2
+     ],
+     [
+      127,
+      2
+     ],
+     [
+      130,
+      2
+     ]
+    ],
+    "publisher_reported_fired_detectors": [],
+    "publisher_reported_flipped_observables": [
+     4,
+     5,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "lean_physical_witness": {
+    "source": "gross/PauliBridge/FullXBase.lean",
+    "location_pauli_pairs": [
+     [
+      1224,
+      14
+     ],
+     [
+      1225,
+      14
+     ],
+     [
+      1226,
+      14
+     ],
+     [
+      1227,
+      14
+     ],
+     [
+      1228,
+      14
+     ],
+     [
+      1229,
+      14
+     ],
+     [
+      1278,
+      14
+     ],
+     [
+      1281,
+      14
+     ],
+     [
+      1555,
+      10
+     ],
+     [
+      1558,
+      10
+     ],
+     [
+      1561,
+      10
+     ],
+     [
+      1564,
+      10
+     ]
+    ],
+    "same_fault_set_as_dataset_failure_file": false
+   }
+  },
+  {
+   "subject": "gross Z",
+   "file": "gross_d12_432q/Z.stim",
+   "independently_computed_sha256": "fbfce213187535891d259c13d7c586227fed6c88f779516714b667ca0a98ceb4",
+   "publisher_records": {
+    "gross/CERTIFIED.json": "MATCH",
+    "dataset SHA256SUMS": "MATCH",
+    "dataset circuits.parquet": "MATCH",
+    "dataset Z_failure.json": "MATCH",
+    "manifest entry gross/provenance/gross_Z/circuit.stim": "MATCH",
+    "gross/CERTIFICATION_MANIFEST.json": "MATCH",
+    "gross/GROSS_Z_CERTIFIED.json": "ABSENT",
+    "gross/PAULI_END_TO_END_AUDIT.json": "MATCH"
+   },
+   "static_counts": {
+    "bytes": 247121,
+    "ends_with_newline": false,
+    "instruction_lines": 2081,
+    "instruction_names": [
+     "CX",
+     "DEPOLARIZE1",
+     "DEPOLARIZE2",
+     "DETECTOR",
+     "M",
+     "MX",
+     "OBSERVABLE_INCLUDE",
+     "R",
+     "RX",
+     "TICK",
+     "X_ERROR",
+     "Z_ERROR"
+    ],
+    "qubits": 432,
+    "max_qubit_index": 431,
+    "tick_lines": 67,
+    "cnots": 6912,
+    "resets": 1872,
+    "measurement_records": 1872,
+    "detectors": 1728,
+    "observables": 12,
+    "noise_locations": 21888,
+    "noise_locations_by_channel": {
+     "DEPOLARIZE1": 11232,
+     "DEPOLARIZE2": 6912,
+     "X_ERROR": 2016,
+     "Z_ERROR": 1728
+    },
+    "physical_alternatives": 141120,
+    "noise_arguments": [
+     "0.001"
+    ]
+   },
+   "failure_set_static_check": {
+    "declared_circuit_sha256_matches_bytes": true,
+    "declared_fault_count": 12,
+    "listed_faults": 12,
+    "distinct_locations": 12,
+    "each_fault_names_an_allowed_alternative": true,
+    "location_pauli_pairs": [
+     [
+      157,
+      1
+     ],
+     [
+      288,
+      1
+     ],
+     [
+      1800,
+      1
+     ],
+     [
+      2177,
+      1
+     ],
+     [
+      2181,
+      1
+     ],
+     [
+      2183,
+      1
+     ],
+     [
+      2184,
+      1
+     ],
+     [
+      2188,
+      1
+     ],
+     [
+      2448,
+      1
+     ],
+     [
+      2449,
+      1
+     ],
+     [
+      2453,
+      1
+     ],
+     [
+      2459,
+      1
+     ]
+    ],
+    "publisher_reported_fired_detectors": [],
+    "publisher_reported_flipped_observables": [
+     0,
+     1,
+     3,
+     7,
+     8,
+     9
+    ]
+   },
+   "lean_physical_witness": {
+    "source": "gross/PauliBridge/FullZBase.lean",
+    "location_pauli_pairs": [
+     [
+      2088,
+      5
+     ],
+     [
+      3325,
+      1
+     ],
+     [
+      3456,
+      1
+     ],
+     [
+      4482,
+      5
+     ],
+     [
+      4486,
+      5
+     ],
+     [
+      4487,
+      5
+     ],
+     [
+      4492,
+      5
+     ],
+     [
+      5186,
+      5
+     ],
+     [
+      5190,
+      5
+     ],
+     [
+      5192,
+      5
+     ],
+     [
+      5197,
+      5
+     ],
+     [
+      5199,
+      5
+     ]
+    ],
+    "same_fault_set_as_dataset_failure_file": false
+   }
+  },
+  {
+   "subject": "two_gross X",
+   "file": "two_gross_d18_576q_512layers/X.stim",
+   "independently_computed_sha256": "3ca529f3877037a5bb3058a9e1f97c67a44f022dfcf53b2962a77b7d946b0643",
+   "publisher_records": {
+    "two_gross/CERTIFIED.json": "MATCH",
+    "dataset SHA256SUMS": "MATCH",
+    "dataset circuits.parquet": "MATCH",
+    "dataset X_failure.json": "MATCH",
+    "manifest entry two_gross/provenance/circuits/X.stim": "MATCH"
+   },
+   "static_counts": {
+    "bytes": 2269284,
+    "ends_with_newline": false,
+    "instruction_lines": 21624,
+    "instruction_names": [
+     "CX",
+     "DEPOLARIZE1",
+     "DEPOLARIZE2",
+     "DETECTOR",
+     "M",
+     "MX",
+     "OBSERVABLE_INCLUDE",
+     "R",
+     "RX",
+     "TICK",
+     "X_ERROR",
+     "Z_ERROR"
+    ],
+    "qubits": 576,
+    "max_qubit_index": 575,
+    "tick_lines": 512,
+    "cnots": 51840,
+    "resets": 15840,
+    "measurement_records": 15840,
+    "detectors": 15552,
+    "observables": 12,
+    "noise_locations": 243072,
+    "noise_locations_by_channel": {
+     "DEPOLARIZE1": 159552,
+     "DEPOLARIZE2": 51840,
+     "X_ERROR": 15552,
+     "Z_ERROR": 16128
+    },
+    "physical_alternatives": 1287936,
+    "noise_arguments": [
+     "0.001"
+    ]
+   },
+   "failure_set_static_check": {
+    "declared_circuit_sha256_matches_bytes": true,
+    "declared_fault_count": 18,
+    "listed_faults": 18,
+    "distinct_locations": 18,
+    "each_fault_names_an_allowed_alternative": true,
+    "location_pauli_pairs": [
+     [
+      230987,
+      8
+     ],
+     [
+      231461,
+      8
+     ],
+     [
+      231955,
+      8
+     ],
+     [
+      231975,
+      8
+     ],
+     [
+      232890,
+      8
+     ],
+     [
+      232942,
+      8
+     ],
+     [
+      233355,
+      8
+     ],
+     [
+      233359,
+      8
+     ],
+     [
+      233830,
+      8
+     ],
+     [
+      233842,
+      8
+     ],
+     [
+      234280,
+      8
+     ],
+     [
+      235714,
+      8
+     ],
+     [
+      236188,
+      8
+     ],
+     [
+      236703,
+      8
+     ],
+     [
+      236704,
+      8
+     ],
+     [
+      236705,
+      8
+     ],
+     [
+      237216,
+      8
+     ],
+     [
+      237669,
+      8
+     ]
+    ],
+    "publisher_reported_fired_detectors": [],
+    "publisher_reported_flipped_observables": [
+     0,
+     2,
+     5,
+     6,
+     9
+    ]
+   }
+  },
+  {
+   "subject": "two_gross Z",
+   "file": "two_gross_d18_576q_512layers/Z.stim",
+   "independently_computed_sha256": "3672a5c7f359bf5718f89c5cc1b77b4922ce6c4b493b306c8f39ae6bdb6eb179",
+   "publisher_records": {
+    "two_gross/CERTIFIED.json": "MATCH",
+    "dataset SHA256SUMS": "MATCH",
+    "dataset circuits.parquet": "MATCH",
+    "dataset Z_failure.json": "MATCH",
+    "manifest entry two_gross/provenance/circuits/Z.stim": "MATCH"
+   },
+   "static_counts": {
+    "bytes": 2271850,
+    "ends_with_newline": false,
+    "instruction_lines": 21624,
+    "instruction_names": [
+     "CX",
+     "DEPOLARIZE1",
+     "DEPOLARIZE2",
+     "DETECTOR",
+     "M",
+     "MX",
+     "OBSERVABLE_INCLUDE",
+     "R",
+     "RX",
+     "TICK",
+     "X_ERROR",
+     "Z_ERROR"
+    ],
+    "qubits": 576,
+    "max_qubit_index": 575,
+    "tick_lines": 512,
+    "cnots": 51840,
+    "resets": 15840,
+    "measurement_records": 15840,
+    "detectors": 15552,
+    "observables": 12,
+    "noise_locations": 243072,
+    "noise_locations_by_channel": {
+     "DEPOLARIZE1": 159552,
+     "DEPOLARIZE2": 51840,
+     "X_ERROR": 16128,
+     "Z_ERROR": 15552
+    },
+    "physical_alternatives": 1287936,
+    "noise_arguments": [
+     "0.001"
+    ]
+   },
+   "failure_set_static_check": {
+    "declared_circuit_sha256_matches_bytes": true,
+    "declared_fault_count": 18,
+    "listed_faults": 18,
+    "distinct_locations": 18,
+    "each_fault_names_an_allowed_alternative": true,
+    "location_pauli_pairs": [
+     [
+      239071,
+      1
+     ],
+     [
+      239520,
+      1
+     ],
+     [
+      239545,
+      1
+     ],
+     [
+      239995,
+      1
+     ],
+     [
+      240000,
+      1
+     ],
+     [
+      240013,
+      1
+     ],
+     [
+      240042,
+      1
+     ],
+     [
+      240048,
+      1
+     ],
+     [
+      240062,
+      1
+     ],
+     [
+      240505,
+      1
+     ],
+     [
+      240514,
+      1
+     ],
+     [
+      240521,
+      1
+     ],
+     [
+      240553,
+      1
+     ],
+     [
+      240980,
+      1
+     ],
+     [
+      240996,
+      1
+     ],
+     [
+      241011,
+      1
+     ],
+     [
+      241017,
+      1
+     ],
+     [
+      241023,
+      1
+     ]
+    ],
+    "publisher_reported_fired_detectors": [],
+    "publisher_reported_flipped_observables": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10
+    ]
+   }
+  },
+  {
+   "subject": "cultivation",
+   "file": "cultivation_t_d5_42q/circuit.json",
+   "independently_computed_sha256": "f6d295c9265457d06e0a995970b1720bea8daca4676e85c48b90718ba0b0584a",
+   "publisher_records": {
+    "dataset SHA256SUMS": "MATCH",
+    "dataset circuits.parquet": "MATCH",
+    "dataset failure.json": "MATCH"
+   },
+   "certification_record_in_git": "MISSING",
+   "static_comparison": {
+    "qubits": 42,
+    "layers": 150,
+    "operations": 1482,
+    "gates": {
+     "COND_X": 63,
+     "COND_Z": 10,
+     "CX": 907,
+     "M": 162,
+     "MX": 58,
+     "R": 63,
+     "RX": 128,
+     "T": 45,
+     "T_DAG": 46
+    },
+    "measurement_records": 220,
+    "acceptance_checks": 162,
+    "acceptance_constants_nonzero": 0,
+    "cnots_off_nearest_neighbour": 0,
+    "qasm_operation_sequence_equals_json": true,
+    "qasm_acceptance_equals_json": true,
+    "s_proxy_unconditional_operations_equal_json_per_layer_with_S_for_T": true,
+    "s_proxy_feed_forward_equals_json": true,
+    "s_proxy_acceptance_sets_equal_json": true,
+    "idle_slots_read_from_s_proxy": 3911,
+    "fault_locations": 5393,
+    "alternatives_manuscript_alphabet": 27943,
+    "alternatives_dataset_card_alphabet": 27561,
+    "alphabet_note": "Manuscript Appendix I assigns three Paulis to all 4,266 single-qubit locations, resets included; the dataset card and S proxy assign one flip to each of the 191 resets."
+   },
+   "failure_set_static_check": {
+    "listed_faults": 5,
+    "all_on_output_data_qubits": true,
+    "all_pauli_Z": true,
+    "layers": [
+     149
+    ]
+   }
+  }
+ ],
+ "record_identities": {
+  "gross/CERTIFICATION_MANIFEST.json": {
+   "computed_sha256": "b0c4c00a40c51ceb22585197025d87e9364fe9a939873765646509857bb62ecd",
+   "CERTIFIED.json_manifest_sha256": "b0c4c00a40c51ceb22585197025d87e9364fe9a939873765646509857bb62ecd",
+   "manuscript_abbreviation": "8911c8aa...8d9"
+  },
+  "two_gross/PACKAGE_MANIFEST.json": {
+   "computed_sha256": "24cfc14495ed8a798ff0f0d26b198444382e65284569383a52007579f0adc2e1",
+   "CERTIFIED.json_manifest_sha256": "adadc6241acddf2517302258a8204a32363689478a6c878a231eea0ae21febc4",
+   "recorded_hash_belongs_to": [
+    "MANIFEST.json"
+   ],
+   "manuscript_abbreviation": "adadc624...bc4"
+  },
+  "gross_source_bytes": {
+   "sum_of_manifest_entries": 298718718,
+   "CERTIFIED.json": 298718620
+  }
+ },
+ "lean_static": {
+  "released_modules": {
+   "gross": 97,
+   "two_gross": 37
+  },
+  "declarations_inventoried": 1052,
+  "trusted_construct_scan_outside_comments": {
+   "sorry": [],
+   "admit": [],
+   "native_decide": [],
+   "implemented_by": [],
+   "extern": [],
+   "unsafe": [],
+   "ofReduceBool": [],
+   "ofReduceNat": [],
+   "trustCompiler": [],
+   "skipKernelTC": [],
+   "axiom": [],
+   "opaque": []
+  },
+  "decide_plus_kernel_occurrences": 19,
+  "fixture_reads_at_elaboration": [
+   {
+    "module": "LeanBB.GrossXProjectionData",
+    "package": "gross",
+    "loader": "lookupOptionNatFromFile",
+    "fixture": "source/grossX_image.txt"
+   },
+   {
+    "module": "LeanBB.GrossZChoiceData",
+    "package": "gross",
+    "loader": "lookupNatFromFile",
+    "fixture": "source/grossZ_sector_map0.txt"
+   },
+   {
+    "module": "LeanBB.GrossZChoiceData",
+    "package": "gross",
+    "loader": "lookupNatFromFile",
+    "fixture": "source/grossZ_sector_map1.txt"
+   },
+   {
+    "module": "LeanBB.GrossZFullProjectionData",
+    "package": "gross",
+    "loader": "lookupOptionNatFromFile",
+    "fixture": "source/grossZ_full_sector_image.txt"
+   },
+   {
+    "module": "LeanBB.GrossZLiftData",
+    "package": "gross",
+    "loader": "lookupOptionNatFromFile",
+    "fixture": "source/grossZ_sector_image.txt"
+   },
+   {
+    "module": "LeanBB.GrossZSector",
+    "package": "gross",
+    "loader": "lookupPairNatFromFile",
+    "fixture": "source/grossZ_sector_columns.txt"
+   },
+   {
+    "module": "TwoGross512.RawXData",
+    "package": "two_gross",
+    "loader": "lookupNatFromFile",
+    "fixture": "source/X_row_images.txt"
+   },
+   {
+    "module": "TwoGross512.RawZData",
+    "package": "two_gross",
+    "loader": "lookupNatFromFile",
+    "fixture": "source/Z_row_images.txt"
+   }
+  ],
+  "closures": [
+   {
+    "theorem": "PauliBridge.QuantumDistance.end_to_end_both",
+    "module": "PauliBridge.QuantumDistanceBoth",
+    "import_graph_basis": "released imports; publisher audit imports for withheld modules",
+    "project_modules_reached": 8456,
+    "present": 96,
+    "missing": 8360
+   },
+   {
+    "theorem": "LeanBB.GrossCertified.exact_distance_both",
+    "module": "LeanBB.GrossCertified",
+    "import_graph_basis": "released imports; publisher audit imports for withheld modules",
+    "project_modules_reached": 7205,
+    "present": 35,
+    "missing": 7170
+   },
+   {
+    "theorem": "TwoGross512.Certified.exact_distance_both",
+    "module": "TwoGross512.Certified",
+    "import_graph_basis": "released imports only; lower bound, since withheld modules import further modules",
+    "project_modules_reached": 1074,
+    "present": 20,
+    "missing": 1054
+   }
+  ],
+  "library_subset": {
+   "gross": {
+    "released_modules": 97,
+    "import_complete": 67,
+    "publisher_library_list": 66,
+    "listed_but_import_incomplete": [],
+    "import_complete_but_unlisted": [
+     "LeanBB.GrossZSector"
+    ]
+   },
+   "two_gross": {
+    "released_modules": 37,
+    "import_complete": 25,
+    "publisher_library_list": 25,
+    "listed_but_import_incomplete": [],
+    "import_complete_but_unlisted": []
+   }
+  },
+  "two_gross_circuit_bridge_modules_in_publisher_manifest": []
+ },
+ "receipts_publisher_reported": {
+  "gross": {
+   "rows": 7205,
+   "with_exit_code": 7182,
+   "exit_code_zero": 7182,
+   "without_axiom_field": 23,
+   "axioms_outside_standard_three": [],
+   "source_sha256_disagreeing_with_manifest": 0,
+   "reported_seconds_sum": 216272.5,
+   "reported_seconds_max": 447.85
+  },
+  "gross_bridge": {
+   "rows": 1252,
+   "with_exit_code": 1252,
+   "exit_code_zero": 1252,
+   "without_axiom_field": 276,
+   "axioms_outside_standard_three": [],
+   "source_sha256_disagreeing_with_manifest": 0,
+   "reported_seconds_sum": 37115.7,
+   "reported_seconds_max": 357.2
+  },
+  "two_gross": {
+   "rows": 4686,
+   "with_exit_code": 4686,
+   "exit_code_zero": 4686,
+   "without_axiom_field": 0,
+   "axioms_outside_standard_three": [],
+   "source_sha256_disagreeing_with_manifest": 0,
+   "reported_seconds_sum": 119049.3,
+   "reported_seconds_max": 50.08
+  }
+ },
+ "publisher_audit_limits": [
+  "SHA256 and filesystem-to-literal identity are external provenance checks; Lean checks the explicit byte lists.",
+  "Source syntax is the exact supported frozen subset, bound by canonical rendering; this is not a verified complete Stim parser.",
+  "The 512-wire physical register contains the 432 source wires and unused spectators.",
+  "Legacy successful receipts bind source hashes but did not record object hashes; current objects are pinned here and in consuming modern receipts.",
+  "Restored LeanBB and mathlib objects are reused pinned dependencies; this audit does not claim a fresh rebuild of them."
+ ],
+ "missing": {
+  "generated_bundles": [
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/*",
+    "files": 9,
+    "recorded_bytes": 28757095,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "8513f62332211237551bcd1a262aafc93cf589bb3572c0f0148511af0f0ae65c"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossXAssembly",
+    "files": 490,
+    "recorded_bytes": 20334230,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "56381ad10ec3947f597c31c5c21fe8d8e5ab21b46dc2aedd0795f2ce0fb63897"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossXChunks",
+    "files": 2061,
+    "recorded_bytes": 11905411,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "a508c813382fa53c42790861183860e9f644a0f1d6f1b03ee66fdeebd1dc5e8a"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossXProjectionChecks",
+    "files": 87,
+    "recorded_bytes": 27294,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "1a29e4073d2c62a48759dc30a7deb64caf632ebc959f10ac2b528f4dee980cd4"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossXRankChunks",
+    "files": 440,
+    "recorded_bytes": 2189057,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "c8db20442978ef2fc58e2f3900c7041fbe36bcdc2e5ec55a2914be0812e69963"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossZAssembly",
+    "files": 534,
+    "recorded_bytes": 26346353,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "0b53dec3b308b5b4072533bd2a87dd8b20b1ae1e8112576c52833c1861cd847c"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossZChoiceChecks",
+    "files": 24,
+    "recorded_bytes": 7804,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "06cf9f14ac95815ab151ad92da8087dd1b4b5c7268cbca67bb60f43773c1694c"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossZChunks",
+    "files": 3414,
+    "recorded_bytes": 17139558,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "aa0b3ca51a0edcdad18f279b8096be8b91a6f0ecc25643b1bf9518e765211204"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossZFullProjectionChecks",
+    "files": 87,
+    "recorded_bytes": 28338,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "00625f086feb5673052be70ba1dee9a24eb134607b0a60808a57420129d42b2a"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "LeanBB/GrossZLifts",
+    "files": 24,
+    "recorded_bytes": 320917,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "52f934ef33b9f7ca1081f6cce90eead64761ebbe4fd3160182b8fad52d68e987"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "README_CERTIFIED.md",
+    "files": 1,
+    "recorded_bytes": 4035,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "8e193928f3592c55628257deb432e3ec8b4feb455e0cf5367470146f0acf32f6"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "certificates/grossX_rank_split",
+    "files": 4409,
+    "recorded_bytes": 12866899,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "1b1c27e598294a48571ad899b6a552642ffc4dffa9ffd28ef6b52ae951f6f4d3"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "certificates/grossX_split",
+    "files": 28684,
+    "recorded_bytes": 62463185,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "d6e9f5add7b05ba2de264719bfc19a80a0bc2f97c58ff46e359a7b4803099f23"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "certificates/grossZ_split",
+    "files": 40978,
+    "recorded_bytes": 103037571,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "539d5910a24769770870ae7dc1b1ae2b687c366148549ccc0dac584a9c0e6cf7"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "logs/*",
+    "files": 12,
+    "recorded_bytes": 14449,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "f06bd4170dff0f671b871e4b59ebea96c09b9d8b826622ad2227604a350d3230"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "provenance/*",
+    "files": 2,
+    "recorded_bytes": 15695,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "a906eb4f96839cac2e008286f1c8880d2d0578e9437e23094ceea9b703476372"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "provenance/gross_X",
+    "files": 21,
+    "recorded_bytes": 3803133,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "5b598428b6a22c95e211b960cbcb0f1077ef5d4fe5cc1c0019762583b98bcbaf"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "provenance/gross_Z",
+    "files": 21,
+    "recorded_bytes": 4025207,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "46ee25a3a8a08a79be403c43ed94caf4b08ab7fe1d5f84a08177c57cc2c22944"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "source/*",
+    "files": 7,
+    "recorded_bytes": 5263126,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "12279382a1f9717bafcff00db1e4d2c1a8a5c20b2095e4d4bff58fa1c74f9e3f"
+   },
+   {
+    "publisher_list": "gross",
+    "group": "tools/*",
+    "files": 2,
+    "recorded_bytes": 8413,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "e80aabbca9559cdf306df5133b9c4dd015eca3f7fc638912aa80f1ba5ba6ddca"
+   },
+   {
+    "publisher_list": "gross_bridge",
+    "group": "PauliBridge/*",
+    "files": 1190,
+    "recorded_bytes": 83560681,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "58ea3986eb34b2234970aa1cdcd0f0fd407ec45a6a14b6bf8db10e30beede735"
+   },
+   {
+    "publisher_list": "gross_bridge",
+    "group": "response_data/*",
+    "files": 544,
+    "recorded_bytes": 130699690,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "649a0ec0878e02006c731fedcf995dda34c0c69bb1e3d1403f6cc680882471f9"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "MANIFEST.json",
+    "files": 1,
+    "recorded_bytes": 9181146,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "6a3783b207b9f1a6635cf3d8b81793e7e804580d366f31ddfaede2cb7d02c5e7"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "README.md",
+    "files": 1,
+    "recorded_bytes": 3747,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "452f5231d67055117329fb55b597747824d148f968f192eec4e8882966074953"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/*",
+    "files": 3,
+    "recorded_bytes": 397272,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "e31e03bdb2d86d792609baa50fb9589e380705e27f5705bc1f6febf2d20df719"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/OwnersX",
+    "files": 145,
+    "recorded_bytes": 38707,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "17ba25b37ac5273cbed520e3aa26061c8de253b35bf6c70fc959f71ab58d74e7"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/OwnersZ",
+    "files": 145,
+    "recorded_bytes": 38707,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "279c5a73d186cecf944f6fdc53ec0466e35b9cca1a0533079c627e2ae741a0e1"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/RawXBlocks",
+    "files": 526,
+    "recorded_bytes": 23593132,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "26cb6dd4220802f00a0bf9fd7cef7706900ec4452b24a5eea5d15e7842508142"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/RawZBlocks",
+    "files": 522,
+    "recorded_bytes": 23471144,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "f20cb046d956f0451382460dbbe0f0b841f9d37ee95cbe58042c7c03b77c4d2f"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/SearchXA000",
+    "files": 1618,
+    "recorded_bytes": 19454974,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "184a76738b233515c6919ae7c7192f128d1a4b0fc8cd789dcfed4ca6b79375fe"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/SearchXA144",
+    "files": 3,
+    "recorded_bytes": 2023,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "22641f25bd1d9dc32d648c7e802bcef47f64c1808313c0b7b360d025b1ab602c"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/SearchZA000",
+    "files": 1685,
+    "recorded_bytes": 19856660,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "0bdaf5527316ab14880718d5857c2aa3a04aa3591ddc15faaad08d1a43b2cd4c"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "TwoGross512/SearchZA144",
+    "files": 3,
+    "recorded_bytes": 1915,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "a0113ec310afa461b377bd5a63c763994156cd6bef4cd3be934c49409edd12bd"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "benchmarks/*",
+    "files": 1,
+    "recorded_bytes": 238,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "ddfcf6bb3bb893b896914c0d3a1ad3ea968a0146438540553273d923a68f633c"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "certificates/X_split_A000",
+    "files": 22933,
+    "recorded_bytes": 46529436,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "f7dabf2ee6881a5dc194750855f2f3b67c251c25760bcf78a5a49252059b8a83"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "certificates/X_split_A144",
+    "files": 2,
+    "recorded_bytes": 4347,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "f2f8a5a8cb85f0f195a109729ea9e3c822fa4a425a44007fc62bdfe0dc0ecf0d"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "certificates/Z_split_A000",
+    "files": 23452,
+    "recorded_bytes": 48104271,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "ca1757c983ce2d05c214e46e346ef5adb19ed17d1167f89557eabab9d1a8e9c2"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "certificates/Z_split_A144",
+    "files": 2,
+    "recorded_bytes": 6874,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "7b96ace314df73bf57255903d93e55bdf1315667b792e55d594b6035e0013ed2"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "logs/*",
+    "files": 9374,
+    "recorded_bytes": 4803829,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "c09507a6511dad2382bf925673904a596c5b0a4f7d3f9dac1fb57920df3c2ce6"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/*",
+    "files": 8,
+    "recorded_bytes": 40107,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "21f74c4da4c7a77d3de3b56b375c092a5ae18f59339bf06034876c4fed0b4ea9"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/audit",
+    "files": 11,
+    "recorded_bytes": 34907,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "88e297eb494e5c9a4ef2b38b50e762ac735ba003e9bf041756ffce83f29430da"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/bounds",
+    "files": 11,
+    "recorded_bytes": 22022,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "38a9023de7bc8260add9848b39b8fa7f533e01e9400d9ce34a020cdc1fd697d6"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/certificates",
+    "files": 14,
+    "recorded_bytes": 59150362,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "9312d1748253ae6477daa88df7eb52504b057972910a79dd7143743ba4543f4d"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/circuits",
+    "files": 2,
+    "recorded_bytes": 4541134,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "46f157d07039cfaa12cc56a077a382835cc9282b8f4af02c457957a030611a5d"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/data_code_certificate",
+    "files": 19,
+    "recorded_bytes": 216214,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "7cc3a03381a9a04a411b61ba82855e31d6cb6b67d6359eff80b369cb03d1530b"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/intermediates",
+    "files": 22,
+    "recorded_bytes": 321415,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "e55e0034120f07b1e9dd3b976457324f2ee897229f655bbcde5d2ebdcf4719cf"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/provenance",
+    "files": 10,
+    "recorded_bytes": 236581,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "4f00019f11d28f6d59e1abfaf69389a3067e6b767b454156a4a182728f118c94"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "provenance/source",
+    "files": 12,
+    "recorded_bytes": 232608,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "e3cacd5bb2ffde65d4429973899c63eb445c302770a2be08d02ef9a014b66c06"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "source/*",
+    "files": 9,
+    "recorded_bytes": 1246251,
+    "used_by_final_build": true,
+    "status": "MISSING",
+    "expected_listing_sha256": "6ae970652b4317c8b85990abdf7ee26e2b90709c93fabe51e9791297fc45daf0"
+   },
+   {
+    "publisher_list": "two_gross",
+    "group": "tools/*",
+    "files": 7,
+    "recorded_bytes": 25229,
+    "used_by_final_build": false,
+    "status": "MISSING",
+    "expected_listing_sha256": "7779420ddc195d8af4fb8ff4b48f544289f1c3ad55a8b58d37bd1b37bd522b3a"
+   }
+  ],
+  "two_gross_circuit_bridge": {
+   "status": "MISSING",
+   "evidence": "No circuit-byte, interpreter, export or reference module for two-gross appears in the released sources, PACKAGE_MANIFEST.json or receipts; frame_exact_of_projected_export is instantiated for the gross circuits only."
+  },
+  "cultivation_proof": {
+   "status": "MISSING",
+   "named_in_manuscript": [
+    "InstrumentPath.execute_phase_eq_pathSum",
+    "FrozenInstrument.all_slots_parsed",
+    "FrozenInstrument.frozen_stream_pathSum",
+    "StaticCSS.exact_static_Pauli_distance_five"
+   ],
+   "final_distance_theorem_name": "not stated in any acquired artifact",
+   "manuscript_hash_abbreviations": {
+    "design": "290b39a9...7c98",
+    "code data": "0f99e2e1...6ae5",
+    "frozen package": "44aa5399...bc1b"
+   }
+  }
+ },
+ "git_files": [
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "bytes": 1688,
+   "sha256": "0bb467b0ab016fbd21a87e657c776f2bf05f50842c180b5dc3934fe1e9f6fc1e",
+   "git_blob_sha1": "290abebca839176e2286af8ebf59441497cb5f32",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "CITATION.cff",
+   "mode": "100644",
+   "bytes": 703,
+   "sha256": "fc240c6336a06b915abccaf4221ef2409a12e02728b68e1028d63379d1655c23",
+   "git_blob_sha1": "4685faa15b90a005a50a5c7d28493c3a21fe942b",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 19753,
+   "sha256": "274746dab57fa84eeb403836579076474d132178b54e3365e6ee17bbce21f643",
+   "git_blob_sha1": "8996cd3bf4370f9778c25442953079936ea7b97e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 3314,
+   "sha256": "55db10f7c17929c281feb10880d6b98ff69e8c4172f1bcb0454f85ac652f4343",
+   "git_blob_sha1": "fdbeffa514982a55d63755f7d5bf1e3489dcbbec",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/CERTIFICATION_MANIFEST.json",
+   "mode": "100644",
+   "bytes": 15473239,
+   "sha256": "b0c4c00a40c51ceb22585197025d87e9364fe9a939873765646509857bb62ecd",
+   "git_blob_sha1": "5c581333fafe6d14b33d135ecd6c7cfb5264d9a1",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/CERTIFIED.json",
+   "mode": "100644",
+   "bytes": 2048,
+   "sha256": "4cef8fc7020086b58ecf0695cbcb8add7deaad791df5d2ce11b33f142822902a",
+   "git_blob_sha1": "f50973b20913f91d23f9e8db492199484f462f1e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/GROSS_X_CERTIFIED.json",
+   "mode": "100644",
+   "bytes": 1103,
+   "sha256": "20f1477b6559b723588c2b8be9acca3cb6d24ca5004399c7da20e088ce859ba6",
+   "git_blob_sha1": "6d0abb0df7e0ccaddfec910b41ec2c13663c4c1a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/GROSS_Z_CERTIFIED.json",
+   "mode": "100644",
+   "bytes": 1228,
+   "sha256": "4f229cda82c9d99130bcd78522999dc91e45fffb34a37b4fadd137ddadb20df8",
+   "git_blob_sha1": "c3cd33a293356c9840f0b22c269e89d8f4fb7608",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LIBRARY_MODULES.txt",
+   "mode": "100644",
+   "bytes": 1579,
+   "sha256": "8fda62adb3220bbf7ff738601eae5596fb66c8959eb649f4e347d83f459d2044",
+   "git_blob_sha1": "191f38999a71d1cbe86b5eb5617f04111f2b07cc",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/LeanBB/BitSums.lean",
+   "mode": "100644",
+   "bytes": 6007,
+   "sha256": "a97df839cf34d220447a34f01731f3327943c339fe59da1722c521eb5b9cc644",
+   "git_blob_sha1": "4f295c4e9f69566d820269a46669538571c6c556",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Bounds.lean",
+   "mode": "100644",
+   "bytes": 4799,
+   "sha256": "66d47cca3e6cd42d929332ee5bcf6efe8374d6255c1103cfaecfb97b2a0899a2",
+   "git_blob_sha1": "885e70ceef8abcf75bb8fd7ebad5b2d03cdbe7d4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Checker.lean",
+   "mode": "100644",
+   "bytes": 10012,
+   "sha256": "3cdde0ab29c7789df2abf2d44954c8a7120441385d87a945ef1ad8e1d6f7b44f",
+   "git_blob_sha1": "207e47e96fbdc76ff46045939c37c639e15877d0",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/ChoiceSymmetry.lean",
+   "mode": "100644",
+   "bytes": 3146,
+   "sha256": "e675dcd461ba290cf1d076b76d49a6fbbbd3a66f82f7ad967d7885fb6afe393a",
+   "git_blob_sha1": "6de446351b0883fd9842965a5788567471a27774",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Enumeration.lean",
+   "mode": "100644",
+   "bytes": 5782,
+   "sha256": "4b213fb4acf211617eb47cef220cd1aca3cde5a0b5090e044597fb43df6d4d28",
+   "git_blob_sha1": "3a08548a01487446fb834853a21f248cab56e74b",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/EnumerationThreshold.lean",
+   "mode": "100644",
+   "bytes": 4552,
+   "sha256": "09a970dc2cfc06ec0194559b8b9a8d31075f2d79be729edbc73e1a864b7a8929",
+   "git_blob_sha1": "51a5f9de4fc6bc3f1a43da9ace8a4d6ea28817d5",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/FastChecker.lean",
+   "mode": "100644",
+   "bytes": 2430,
+   "sha256": "d914668442d3c1f4f2fcf11a9b901d76945bd1242d39fda7c635570bb2c9e899",
+   "git_blob_sha1": "3f5f5d9638187f36bf85024311ec90248de1a1b9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/FastLiftChecker.lean",
+   "mode": "100644",
+   "bytes": 5158,
+   "sha256": "680f60b5d877b42ad65f0108d36f727192d2966bee4c63edd8f3bf04e1a8e64d",
+   "git_blob_sha1": "498c90f748636d0eaffa2a074a2a72603c8cc0ac",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossCertified.lean",
+   "mode": "100644",
+   "bytes": 497,
+   "sha256": "c5d09c655e59da1811d2b6aebcaa756283a37fc557b781016b6b1af636b8455b",
+   "git_blob_sha1": "54b9fc890f9fbfd65e576da7605dd26a04c92428",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossXCertified.lean",
+   "mode": "100644",
+   "bytes": 2048,
+   "sha256": "12f39438d87721681ece903432355ea0a38f077bba8c0a97b9af9a3e4920cd0a",
+   "git_blob_sha1": "30d9f1941e0467fff19130fa8919890114714860",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossXProjection.lean",
+   "mode": "100644",
+   "bytes": 6281,
+   "sha256": "69dbfd7c5ed5ef2bab907a98cb3a988fe5007f2fe83a258459d168b18723e34f",
+   "git_blob_sha1": "37a3606a39c20266499efd94bbb28e5c41327c55",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossXProjectionData.lean",
+   "mode": "100644",
+   "bytes": 1084,
+   "sha256": "f8914c5adeed8445d59c03996e42240b719283a1f4ce55cf5205799fa134e072",
+   "git_blob_sha1": "71e0a2e343d54fe1f0c9c5c0e0b460c5b43229bd",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossXReduction.lean",
+   "mode": "100644",
+   "bytes": 1167,
+   "sha256": "29857c39bffa5d9ba9c4f87f30ecdeec0538b911c54caf85bf984633830841ad",
+   "git_blob_sha1": "6ed536f7792ab4fffcaf31884f203d131b0b22f1",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZCertified.lean",
+   "mode": "100644",
+   "bytes": 1090,
+   "sha256": "5c99a98354e44b74b91a3575eed24737dae0677d158861a73b9a83257c0f42c0",
+   "git_blob_sha1": "fabc2eee2e2c20f06a019d208dd192a7d1f87c74",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZChoiceData.lean",
+   "mode": "100644",
+   "bytes": 2496,
+   "sha256": "0fbaba96927789a524d5c7753010cf9197c63fdd0b9664dfa02540b05ed08c99",
+   "git_blob_sha1": "c81911aa8b0c174c511de7c8fe1b335a3d1add7a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZEnumeration.lean",
+   "mode": "100644",
+   "bytes": 2949,
+   "sha256": "bd203af07134954b89f72a272a372baa13910f7fcb293a3ebe554f7976ee2661",
+   "git_blob_sha1": "2e416d976ea3cb73bad6c5b6d3341646643c78ae",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZFullProjection.lean",
+   "mode": "100644",
+   "bytes": 6681,
+   "sha256": "6281867c434d043867c10a69dce61fa0b3a06679ebe320004496781c6937005c",
+   "git_blob_sha1": "1bbe39137cdc4557567bba29185155ab01f6f6b4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZFullProjectionData.lean",
+   "mode": "100644",
+   "bytes": 4639,
+   "sha256": "5673bf8aa83e09fe285f7f8319b427b1470dc93633b9d5aeb308f9b60139dd13",
+   "git_blob_sha1": "26f44d0ba3af82884c8beb70a41059df69d5d6ae",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZLiftData.lean",
+   "mode": "100644",
+   "bytes": 43133,
+   "sha256": "7ce694eb3619e739998fc431ad00ab8d46d6d003e9969035ddfbc2dba65339fa",
+   "git_blob_sha1": "0d462dfcd76c71621c07d309270f69b0f012c4c3",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZLiftSymmetry.lean",
+   "mode": "100644",
+   "bytes": 3296,
+   "sha256": "666b3bce94ab952f6ea3df6d4d9145d63268b5f7b75f115fb289c6ad5da90445",
+   "git_blob_sha1": "60116d97d18ed64bc82b003c553328186fb554c9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/GrossZSector.lean",
+   "mode": "100644",
+   "bytes": 401,
+   "sha256": "593c6049278ceb0a612c93764442c5c4a785eb12de75c9322fcedbfa220d4253",
+   "git_blob_sha1": "b40fb6161556b8f6d2ac3067dcf568e7466a020f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Join.lean",
+   "mode": "100644",
+   "bytes": 884,
+   "sha256": "42a0bbdf417671e59623dffac94e33c8bfb9617b934b397a85689b48c1772748",
+   "git_blob_sha1": "df9883afbac150401192f579afc8bd4708adc034",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/LiftChecker.lean",
+   "mode": "100644",
+   "bytes": 5280,
+   "sha256": "dae64797cc66a7f9797ba3f0c05d72b5e2f45d9c7edfcc1416474dd08e8e78a0",
+   "git_blob_sha1": "53923c77adfca7b28daf05d346f5bea8ae3d668a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/LoadCertificate.lean",
+   "mode": "100644",
+   "bytes": 2288,
+   "sha256": "5591e5c675c96ec4e3a1db99888492f0775e11a125867e8997af1770f9bb1286",
+   "git_blob_sha1": "710b5cc1f30f381894ac19d7cd7af95915d1ca34",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/LoadLookup.lean",
+   "mode": "100644",
+   "bytes": 1222,
+   "sha256": "ba156770316c78bf51e2c3b1975a05d5e56c98ef687ff36ae13f0e5fcf03f518",
+   "git_blob_sha1": "04ae0b96c8826cdb0ee17339e00dc9aa37a4b29a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/LoadNat.lean",
+   "mode": "100644",
+   "bytes": 587,
+   "sha256": "de50c3c78d466fabdccae7f4102f598fab6413d0bd9467ef588308b80ff8447d",
+   "git_blob_sha1": "c07b9c9c5ffa2a0b4bdb560e82e8f3efacfb51d7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/LoadPair.lean",
+   "mode": "100644",
+   "bytes": 810,
+   "sha256": "fa0ff0a832d66e8321409ce314566c738d02db2f0d9c3cb7d92793b49f0fd0f4",
+   "git_blob_sha1": "c0886b39d2f3b3f067d1bd1c7502bebcefeb1ca3",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Model.lean",
+   "mode": "100644",
+   "bytes": 1407,
+   "sha256": "1961c235117734ed95a19707590c52b8b5f998f22299a1b3e65eb06c85094fcf",
+   "git_blob_sha1": "5e172a7d9c60171733591a8073d6f1c82c88df55",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Morphisms.lean",
+   "mode": "100644",
+   "bytes": 4844,
+   "sha256": "f5b3f1a3d938ece96ecd45a4429c81e12fec09d3fab3aafb5db8dfd63958c141",
+   "git_blob_sha1": "f93c0c70cc35162259cdba62a7f6267722ee9028",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Projection.lean",
+   "mode": "100644",
+   "bytes": 4124,
+   "sha256": "8e48672c9785ecbe22825112d452d150dd3bb6c923a39d8caeca031ab4cd1c57",
+   "git_blob_sha1": "1f0b686ac5c9074c27c944310657ae25270937ac",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/RankThreshold.lean",
+   "mode": "100644",
+   "bytes": 4044,
+   "sha256": "e88bb232194ba1f4b13e9cb714cb62456e8b1e9a1ec2b892c20bbb1a494941d4",
+   "git_blob_sha1": "025c204c826573c68080646344d852f14b425157",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Refinement.lean",
+   "mode": "100644",
+   "bytes": 4789,
+   "sha256": "722a18c02cd1071910325756924cf4e741433f0bd568ad86ed6440d2448e91f7",
+   "git_blob_sha1": "67df5f8d1fe302eabbe1fa151132a0d71a630707",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Threshold.lean",
+   "mode": "100644",
+   "bytes": 3065,
+   "sha256": "aea31559cd8dfdf7aad5010ffeefd69d3ef56c71deebc834384c1a5b2c48747a",
+   "git_blob_sha1": "6d074c87a8ab6032d2d01af15c0d675820d407d1",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/Tree.lean",
+   "mode": "100644",
+   "bytes": 317,
+   "sha256": "ca6e2452527ab64049db97bbbb3ab495b4165756a34b5a13184bbffaab2398a0",
+   "git_blob_sha1": "804f8876e64aec9591a2f36468881957c7807f79",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/LeanBB/XorSpace.lean",
+   "mode": "100644",
+   "bytes": 3943,
+   "sha256": "f018161fc411546002822dda2cb3715f5ceb4d235a44fb1e32a24844d420e1ab",
+   "git_blob_sha1": "fb3583baeb76dd462026ac4ca03a5cf1d673ffa0",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PAULI_BRIDGE_MANIFEST.tsv",
+   "mode": "100644",
+   "bytes": 192871,
+   "sha256": "0cc628aae9ff3624fedb6b5c480c294790e04b68c8bba29adff560be7527abfb",
+   "git_blob_sha1": "8ddd7f04dcab2e5d202eaeb39e78007641a38af2",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/PAULI_END_TO_END_AUDIT.json",
+   "mode": "100644",
+   "bytes": 3511297,
+   "sha256": "6c1b095e745b5f1d4d2a277b0fcb20dc9527a670b26df5adbb29fa2b1e178962",
+   "git_blob_sha1": "fa7c23796cab49d9640f8c390b1b2cc3d326e99e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyCore.lean",
+   "mode": "100644",
+   "bytes": 1982,
+   "sha256": "5f6a6055cedc384db981a97bd7b9b122b2341ff709ec6423f80d69f919bac2b2",
+   "git_blob_sha1": "8be513670117feb6e7db88c50bd36e3bc7d0eec9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyKeys.lean",
+   "mode": "100644",
+   "bytes": 2891,
+   "sha256": "3b2e0a210fbabfc1a9c25db94f75fdd370c5d675ea5e3446c422a4b3f175ceba",
+   "git_blob_sha1": "cddf46023bb75330e2423cadd213687403322360",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyX.lean",
+   "mode": "100644",
+   "bytes": 31402,
+   "sha256": "4be8b309644bba7659e7cf3a0c5f4ef4190e4b778475df50a6cb882854e48320",
+   "git_blob_sha1": "f18a50ffbf6810ffd2f8c96f2b6432dd58ae67c8",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyXLocations.lean",
+   "mode": "100644",
+   "bytes": 497,
+   "sha256": "ea34ee62c2d338446680d6cd75f66ca4def44188caa4c683cb560f0563b753db",
+   "git_blob_sha1": "949a1cde1447010b02906c9b2c7542c5fdacb181",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyZ.lean",
+   "mode": "100644",
+   "bytes": 31402,
+   "sha256": "144e21d2011aa2145b90168285984e9d52039a4d2024b5de037a59a8f7f83430",
+   "git_blob_sha1": "1bcf2f622d73bc56194a368ec01469c3be12101a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/AssemblyZLocations.lean",
+   "mode": "100644",
+   "bytes": 497,
+   "sha256": "7bf508770785c858ae544dc5f4aa53089d5bb9d004208d3031ef4fdd9059d983",
+   "git_blob_sha1": "2a1ba60e7f2f7a426a329b0c81ad82750fed3a0c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/Backward.lean",
+   "mode": "100644",
+   "bytes": 5192,
+   "sha256": "c971b785c7a32189ec0caa1f0884e93def00346335e3aaceee46291e2b54e7e4",
+   "git_blob_sha1": "dcefc0dadf78d1a602ad7b8125dbcc037d7c0654",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/Certificates.lean",
+   "mode": "100644",
+   "bytes": 972,
+   "sha256": "60f23f77de3dcf7100d6e465e59e851d1cce55fbad393b62722c62c04c04dd7b",
+   "git_blob_sha1": "ad2bb7ffbba8975a002caff0de12d84f42c272a9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CircuitExportBoth.lean",
+   "mode": "100644",
+   "bytes": 1114,
+   "sha256": "40af841b8b9dbd9e336b53c84380810a417182266433b3606e0193c398499c4b",
+   "git_blob_sha1": "6dd1453df4ace16bf719005ae092b0ea5f4dd46b",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CircuitExportCore.lean",
+   "mode": "100644",
+   "bytes": 521,
+   "sha256": "4d3e6cf5ae3203b8bf63c234980118fdc50db844b2a2a23551f319f37b1a5468",
+   "git_blob_sha1": "d2317f40708110c965db0a1660aa8a75a0d1836d",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CircuitExportX.lean",
+   "mode": "100644",
+   "bytes": 14474,
+   "sha256": "baf1f601250b119f5aeddbb82a90089df8a15f8c0144e22051ebfa1fe9fdf1d0",
+   "git_blob_sha1": "5b344730118d5c44db906ff56f35be64e8ded195",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CircuitExportZ.lean",
+   "mode": "100644",
+   "bytes": 14474,
+   "sha256": "56e6ca038f03471ac9fbe3dc16a2d99ef700c6937e478984b22986be551f3ff1",
+   "git_blob_sha1": "3bfb92caae8436d356e186ccd6c5a33c9b99fb73",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/Concrete.lean",
+   "mode": "100644",
+   "bytes": 3238,
+   "sha256": "388538962b7e7b2bfe27d3cc43c6f130b30e8be5b905f20c1941692af25ee2f1",
+   "git_blob_sha1": "04479e53bede14245764f0db987ec18e82901240",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingCircuit.lean",
+   "mode": "100644",
+   "bytes": 4775,
+   "sha256": "b46a75d4734a666090205e8f4d4ec62e60bc71e208cf8b850cb71382efe656c4",
+   "git_blob_sha1": "c33d25b90ada929863c6e66f8e227500d68a3c4e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingCore.lean",
+   "mode": "100644",
+   "bytes": 5688,
+   "sha256": "8ae72e71a8425d6b1cb0f582a1ccb4709ca9d9bd4f2d0a9e3467b5ff22658d0d",
+   "git_blob_sha1": "b8cb14a451f5dde91fa308206c5e4ea61cf0aeed",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingLift.lean",
+   "mode": "100644",
+   "bytes": 2622,
+   "sha256": "1d2e9f1dae0e1f59e27fad87a848f449339ff4d59d2905f61a6f44a7bc740766",
+   "git_blob_sha1": "b7955b1b6b3ce6db06af9ffdde44da34b229529e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingReference.lean",
+   "mode": "100644",
+   "bytes": 5947,
+   "sha256": "410b18d9023f217b7f98368e6fc0c460ce0260090e47f2de37b79bf620f2c68e",
+   "git_blob_sha1": "e72a044a39aa801134795f7f43c9aba23e46e9a2",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingReferenceAPI.lean",
+   "mode": "100644",
+   "bytes": 2715,
+   "sha256": "f2e344a2b84d3f46475c147365ca345d735fcbe4bbbdb5b1230b838c3b4b516a",
+   "git_blob_sha1": "16408225b71ad8d67646f50a30b30b517100a8f3",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingReferenceCore.lean",
+   "mode": "100644",
+   "bytes": 7231,
+   "sha256": "128e2c18cca337a81d3baa0e4c477faa625b69cb2a6ab9c48294a06c58e30b8c",
+   "git_blob_sha1": "e1cd7d789995738c508891ecf8edde8d2866a4ff",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingReferenceStep.lean",
+   "mode": "100644",
+   "bytes": 6777,
+   "sha256": "ce0de3cf59931a3540fd0e0d7121f0a5de21357c5c5282030e7a168aebffab24",
+   "git_blob_sha1": "f95d9480e268f8a7739b2bffc5b58b39886a687f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/CouplingStep.lean",
+   "mode": "100644",
+   "bytes": 3603,
+   "sha256": "526d32dff369d7ea58d85e84a5c6a53f71dfface364bdcac31e52e8227c907e1",
+   "git_blob_sha1": "be6e36a1ba0327f471d2f9eba6fb954629961d81",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/DualCore.lean",
+   "mode": "100644",
+   "bytes": 2959,
+   "sha256": "c4ede1691c6c333ae430ebc3186dc7bbba023772c170df39eadcc1e182206450",
+   "git_blob_sha1": "95b0e84dc15bfe8c05f95164b08cf1b9e762ad5f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/DualStep.lean",
+   "mode": "100644",
+   "bytes": 6030,
+   "sha256": "d20fb6fecf147df1198cacc72d4cc3349aa3273ebc811604f35e2d93bfa1d5b0",
+   "git_blob_sha1": "3f9b414f5d6a593538507f0f79288345a54b3453",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FastBackward.lean",
+   "mode": "100644",
+   "bytes": 3938,
+   "sha256": "f86391cac1cc2c1edb11d0022ca215d5941fc715bb68571e74dfb0c63bd883df",
+   "git_blob_sha1": "ff9054e245b5b5768e91df90e51afd74dd4460ba",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FastCertificate.lean",
+   "mode": "100644",
+   "bytes": 1381,
+   "sha256": "20a361cabc6ffbda7767779a06f3b07b037d7d3260487b1427c85904b02b4ea8",
+   "git_blob_sha1": "ff4686908713ceb0ebff35eebc0a5730a78491d7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FrameDistance.lean",
+   "mode": "100644",
+   "bytes": 1053,
+   "sha256": "50bb96a99c95d454ab12711a207471bac0a47130b0c5716f3d9e831aa6bc945e",
+   "git_blob_sha1": "6060c9de5380da8fa63ab6c180477da1f5865a1f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FullX.lean",
+   "mode": "100644",
+   "bytes": 15183,
+   "sha256": "1ecdc8f621f3d246b19aebb41b9f189294229cf3d29758df37646ada32921f8e",
+   "git_blob_sha1": "2649fbc9fb80f6387f3f1cd172c9279f18afe98f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FullXBase.lean",
+   "mode": "100644",
+   "bytes": 316,
+   "sha256": "5e2787b7fe1c235b8ad441f1c8cbc3e33c42d0d3a0d84a5bef1c70c1820e5782",
+   "git_blob_sha1": "cab3336fad2fd31692adc66245dfcd8b9a9f7110",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FullZ.lean",
+   "mode": "100644",
+   "bytes": 15185,
+   "sha256": "e92e389d590a60b46769e5202f8a7d71bdfb64f836501f02982816edbd789dd4",
+   "git_blob_sha1": "c8c9c0d57246179d6f16293eeb5c707784f17365",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/FullZBase.lean",
+   "mode": "100644",
+   "bytes": 304,
+   "sha256": "2a25dbfbe540a935d4bbfa30719fe0c8998b0a580762355833c3db727600661e",
+   "git_blob_sha1": "f4d0f951d465a4144db0fe86f162951ba22bff03",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/LoadResponseTable.lean",
+   "mode": "100644",
+   "bytes": 2597,
+   "sha256": "c74f27c3022b4fd14de75170791c867d6a960b85af19bedfc0f3464771316e0c",
+   "git_blob_sha1": "d57d9dffcd0bc6f3536357366944ec03a326ea35",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/PackedComposition.lean",
+   "mode": "100644",
+   "bytes": 3414,
+   "sha256": "d93188d986e0b438f118dc13c1b126917cf3ad79df2bac4a8546cb0815b726ff",
+   "git_blob_sha1": "de7cbd17a627829be3da9f934bb990a2d21a974c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/PackedLinearity.lean",
+   "mode": "100644",
+   "bytes": 4860,
+   "sha256": "c84effbd4d4e3558b57285114580382be22639861e34c099bfcac5b92baed09d",
+   "git_blob_sha1": "962a06ff4797f511fe05a4f3c0b809e3349d4336",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/PackedTransfer.lean",
+   "mode": "100644",
+   "bytes": 3911,
+   "sha256": "70a06a13258f0801989cb14bfe3ab5444b4820e9769251a68e3e56d1f348c0c9",
+   "git_blob_sha1": "00602fe4b8dc15d3d562c8fcaf0c232fb3c81c02",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/PhysicalDistance.lean",
+   "mode": "100644",
+   "bytes": 5034,
+   "sha256": "e107b2b48aaebbeec85fabf74257c392f1614b7c356cba081aed400410858849",
+   "git_blob_sha1": "be6523eb0a891a3348da36b4a6273f7a9121a7b8",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/PhysicalSupport.lean",
+   "mode": "100644",
+   "bytes": 5227,
+   "sha256": "9d29d7a3e5398566e868b74cce46c40db8b3b04934895baf0d23d3905365e2ef",
+   "git_blob_sha1": "0001f25396e44413233b6305241af110c138f807",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ProjectedTransfer.lean",
+   "mode": "100644",
+   "bytes": 4041,
+   "sha256": "3b040ff64203fc809ed530f812ec8ff4663541bf4e4f9e0196ba4c1941a5c412",
+   "git_blob_sha1": "f09b18ab570b8c1beab8ea8d8516781a016e15e9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/QuantumDistanceBoth.lean",
+   "mode": "100644",
+   "bytes": 4616,
+   "sha256": "6989a1e2fa0e724035635d3a59c4916fd321459d19f24022dfa5590c38960569",
+   "git_blob_sha1": "8ad676245766763742b8543d25d2febe9c3b5b09",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ReducedModels.lean",
+   "mode": "100644",
+   "bytes": 927,
+   "sha256": "aa6d30fb0ad40a4b26136041b169f14dae7abf3e1ce104745baafbee5148e685",
+   "git_blob_sha1": "1fa83a55104f62b5e1196665fb1b6350b3981d65",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ReducedTargets.lean",
+   "mode": "100644",
+   "bytes": 877,
+   "sha256": "d0091f10a0660e68ad2dd8fa5f8e463c3cf8bb36764555817674feb2db179a61",
+   "git_blob_sha1": "304550f9a505ae2ee5175ae3953f3a813e1cf250",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ReferenceX.lean",
+   "mode": "100644",
+   "bytes": 126108,
+   "sha256": "d72047e4bba32cd3b37db7f08cf7ae63f4b19d5b29463ba6591d89b386ad3f36",
+   "git_blob_sha1": "16cff4ead77d25509b287c45a6e574bdc5ff6e40",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ReferenceZ.lean",
+   "mode": "100644",
+   "bytes": 126108,
+   "sha256": "db400f98f92d8b25290f5c8dfa23546b55e08e35eae0cb60fb9eaf70b41c2ce8",
+   "git_blob_sha1": "c48fea5177b2a5fcf9cc0bd9199e28adad141433",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterActions.lean",
+   "mode": "100644",
+   "bytes": 4158,
+   "sha256": "6f531b08dc3819f57a6c833c643bde28db0e866e405c40215c98b5c08150a2ce",
+   "git_blob_sha1": "0362b5c40c6c4262a84dfe740d9ee0dff55f86ba",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterCNOT.lean",
+   "mode": "100644",
+   "bytes": 3550,
+   "sha256": "cc654d85fe185c1880569a4b90d2a9380824296f242153408c7e94af7ad0b401",
+   "git_blob_sha1": "b84fef145a68b7f096c816d5f97cf697cfdcfdfb",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterCore.lean",
+   "mode": "100644",
+   "bytes": 6668,
+   "sha256": "a95257fe2f0fc03b60c21067c6f9849e60c167c54790e109a7531633b6bee338",
+   "git_blob_sha1": "7542f2d8b126a5d0e39351c1ffbc3216025f1682",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterLeft.lean",
+   "mode": "100644",
+   "bytes": 7388,
+   "sha256": "d1d4c338024d002718701cb493a75256b86468c36648d11be70da51e715f6d7c",
+   "git_blob_sha1": "ab50688a481a4953adff482a0cf5d9e31671c840",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterLocal.lean",
+   "mode": "100644",
+   "bytes": 4883,
+   "sha256": "ce86ad11da16b93cb20e1fecf71d7a20ce9e816365367193e8288334a440f44d",
+   "git_blob_sha1": "e181c43bdbbf7c88e0497dc173b77b0d79225a7a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/RegisterScale.lean",
+   "mode": "100644",
+   "bytes": 1442,
+   "sha256": "7f26d78022a0220b491b94f3b3f0aff4d8414d1b79f2b991f874c71c633cd7b2",
+   "git_blob_sha1": "00b0a0128069292dbdb88acd21c16d6c0ca19a8e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ResponseExport.lean",
+   "mode": "100644",
+   "bytes": 3844,
+   "sha256": "cfa1d5d79239ce0c6f07f5ce51d560ddf5d9cbc827352a611f36f65f415ec4d5",
+   "git_blob_sha1": "6c7a445a1cf1d8ecc2b9615f7a97a582a4dfc236",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ResponseExportComplete.lean",
+   "mode": "100644",
+   "bytes": 4528,
+   "sha256": "9e778a5150c5ed3ccda564a284e0e5ef2b6a710d4e3a3ed7e788687cf39c85f3",
+   "git_blob_sha1": "f91fa1ef696a50a4eabcc71edb082a7ab9f34375",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/ResponseTable.lean",
+   "mode": "100644",
+   "bytes": 2732,
+   "sha256": "34606b9e62c8b59eb288ddaa8d2b3ab826f24bd544432d21c76fbb315cce0973",
+   "git_blob_sha1": "1c2ab98fd3e9cebeea96f83e14980ca842161e74",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceAST.lean",
+   "mode": "100644",
+   "bytes": 6948,
+   "sha256": "d9c82581e470e6035b112337a63b63877fc07e33e8c8baac8acbbfa41db029a2",
+   "git_blob_sha1": "88d4839627e5d92c76963e49c2dc00645adb92a4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceBounds.lean",
+   "mode": "100644",
+   "bytes": 571,
+   "sha256": "b5019ec797f2087aa7a18f76feaec5fa3bcea36ea26a465617c722abdc061842",
+   "git_blob_sha1": "e729d34d45e859919cf511aba4106be10af2382e",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceBytes.lean",
+   "mode": "100644",
+   "bytes": 3770,
+   "sha256": "8a5c6819a2c190e077ab03e808ac3bd9a923e7561271d20a624323a24a549305",
+   "git_blob_sha1": "1f0168478dcbc277a113f995a0965e07408fdd4c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceNoiseBinding.lean",
+   "mode": "100644",
+   "bytes": 1715,
+   "sha256": "8f47d2e613de8e5bf0de64696c294a737dc1aaedc0491ba3c619bfac12b4fe46",
+   "git_blob_sha1": "c65a4ab2a233268e2b2bee3e5700fcfb5bc2bd4d",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceNoiseSupport.lean",
+   "mode": "100644",
+   "bytes": 3562,
+   "sha256": "4c618738f1e44bd99ca41d7765477c58c8c14bce1b1b129c6d96f7c6e9d32960",
+   "git_blob_sha1": "9525f0e955df5aacd59c3181dce72038f6a64f6d",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceQuantumCertificate.lean",
+   "mode": "100644",
+   "bytes": 1076,
+   "sha256": "b12cfe787ace1d2eb8e702bfdadf70bc483420217d2857b48d1133ec66438094",
+   "git_blob_sha1": "a28cb4c0a98b9261080e7b05ee987a81ac386ccb",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceReferenceAssembly.lean",
+   "mode": "100644",
+   "bytes": 1298,
+   "sha256": "c2f49f4736b4074fc572c6ad593468a16756886edf3d6545a7ea4130ad2f7356",
+   "git_blob_sha1": "7fc1ea13e7ec804a6f27016a3b1284c70edbab13",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceReferenceEndpoints.lean",
+   "mode": "100644",
+   "bytes": 740,
+   "sha256": "c21eadf9a81646460b7a4b17b2d38d69caad4034ceca5147a4168c9ad4ce2a63",
+   "git_blob_sha1": "da00eb10dd2ca25072c21fce10355632388f4d80",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceX.lean",
+   "mode": "100644",
+   "bytes": 36147,
+   "sha256": "3969f8d9b22398f181f3142f1d07355fd0f325e929cc658ca1c5ac7b9d229123",
+   "git_blob_sha1": "99deb9a51f1be555819b47b8c9ca884d56857c86",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/SourceZ.lean",
+   "mode": "100644",
+   "bytes": 36147,
+   "sha256": "aa626de6de40249ed45113ac1b27c9adfa2b7f9154f2b7e42d3f3c3c541e67b5",
+   "git_blob_sha1": "17bdf3a102dbf68fe76e7ed137f6ac7345a094a4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/PauliBridge/WellFormed.lean",
+   "mode": "100644",
+   "bytes": 1673,
+   "sha256": "f8894f65b8343e311e1e6666221d9057ad81f39c9fa2e85dd0e3d82dfec62fd0",
+   "git_blob_sha1": "7e8cca4d7a18079e1f3186c21caff01c46240ce7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/lake-manifest.json",
+   "mode": "100644",
+   "bytes": 3140,
+   "sha256": "930ddfaeb6fef771b9b28c58b60b7650641423ded60020532438ead96497c39d",
+   "git_blob_sha1": "3aefb1b3d046d7c32da71ea7f330a8a4b9d670c7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/lakefile.toml",
+   "mode": "100644",
+   "bytes": 295,
+   "sha256": "03bd466df9a03044ee662784d28996b00196f8d6f76017146e6801695caf82a8",
+   "git_blob_sha1": "0ad9c6cc9677e5d5dd61d1415b2645e5e7f589ce",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "DIFFERS",
+   "publisher_recorded_sha256": "0e4aaaa4bfd25ee53cf56fdc1bc2f6b0b07fda483c5436afd55661ecd4d36e3d"
+  },
+  {
+   "path": "gross/lean-toolchain",
+   "mode": "100644",
+   "bytes": 29,
+   "sha256": "194fcae7a59d3268baa175bd3e352dafab6954fe08a5b7caec13bedf36f80315",
+   "git_blob_sha1": "bd19bde0ce12df3a11c3f4fd0b7513c30693d72c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "gross/receipts/gross.jsonl",
+   "mode": "100644",
+   "bytes": 2215740,
+   "sha256": "977a127efaecc253234371b5ad21df02f836ec9e2b25bfbc7515814e1d58f0ef",
+   "git_blob_sha1": "24595586a7610583df65d4e0fa7cec2078d8de4a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "gross/receipts/pauli_bridge.jsonl",
+   "mode": "100644",
+   "bytes": 460371,
+   "sha256": "4f94770e13bb13cdcc4409e06cc793d63b1238136097f1294b391e8ede7d3181",
+   "git_blob_sha1": "cc56421a7e2637ba25931d16b0c3f384e03ed9e1",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "two_gross/CERTIFIED.json",
+   "mode": "100644",
+   "bytes": 3221,
+   "sha256": "ec39617e46e63c5798f9f7847c48dae1b35c81aa949c6211520330b1fb22909b",
+   "git_blob_sha1": "4a9aa0d9f65408779620006f540a344d095d30f4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "DIFFERS",
+   "publisher_recorded_sha256": "0ee7ceaf71435e95ab8cdebadcb26c5086542084d65b0cdedfbab78d7a6aa04b"
+  },
+  {
+   "path": "two_gross/LIBRARY_MODULES.txt",
+   "mode": "100644",
+   "bytes": 468,
+   "sha256": "89708bee7aa08d1c765d79e0ed3c7560abfc9c9184a9a55f32b83ada8c0e65be",
+   "git_blob_sha1": "186b9b375cd2250956d06710a4d3ba13913c2d72",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "two_gross/LeanBB/BitSums.lean",
+   "mode": "100644",
+   "bytes": 6007,
+   "sha256": "a97df839cf34d220447a34f01731f3327943c339fe59da1722c521eb5b9cc644",
+   "git_blob_sha1": "4f295c4e9f69566d820269a46669538571c6c556",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Bounds.lean",
+   "mode": "100644",
+   "bytes": 4799,
+   "sha256": "66d47cca3e6cd42d929332ee5bcf6efe8374d6255c1103cfaecfb97b2a0899a2",
+   "git_blob_sha1": "885e70ceef8abcf75bb8fd7ebad5b2d03cdbe7d4",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Checker.lean",
+   "mode": "100644",
+   "bytes": 10030,
+   "sha256": "76fa05959838acf3624acf69ea5a2ced6ca6972b70ac0f1ec6cf38343b194748",
+   "git_blob_sha1": "c9df81aceb6f7ddee4dcf9af5a68af79e27a10a8",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/FastChecker.lean",
+   "mode": "100644",
+   "bytes": 2430,
+   "sha256": "d914668442d3c1f4f2fcf11a9b901d76945bd1242d39fda7c635570bb2c9e899",
+   "git_blob_sha1": "3f5f5d9638187f36bf85024311ec90248de1a1b9",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Join.lean",
+   "mode": "100644",
+   "bytes": 884,
+   "sha256": "42a0bbdf417671e59623dffac94e33c8bfb9617b934b397a85689b48c1772748",
+   "git_blob_sha1": "df9883afbac150401192f579afc8bd4708adc034",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/LoadCertificate.lean",
+   "mode": "100644",
+   "bytes": 2288,
+   "sha256": "5591e5c675c96ec4e3a1db99888492f0775e11a125867e8997af1770f9bb1286",
+   "git_blob_sha1": "710b5cc1f30f381894ac19d7cd7af95915d1ca34",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/LoadLookup.lean",
+   "mode": "100644",
+   "bytes": 1222,
+   "sha256": "ba156770316c78bf51e2c3b1975a05d5e56c98ef687ff36ae13f0e5fcf03f518",
+   "git_blob_sha1": "04ae0b96c8826cdb0ee17339e00dc9aa37a4b29a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/LoadNat.lean",
+   "mode": "100644",
+   "bytes": 587,
+   "sha256": "de50c3c78d466fabdccae7f4102f598fab6413d0bd9467ef588308b80ff8447d",
+   "git_blob_sha1": "c07b9c9c5ffa2a0b4bdb560e82e8f3efacfb51d7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Model.lean",
+   "mode": "100644",
+   "bytes": 1407,
+   "sha256": "1961c235117734ed95a19707590c52b8b5f998f22299a1b3e65eb06c85094fcf",
+   "git_blob_sha1": "5e172a7d9c60171733591a8073d6f1c82c88df55",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Morphisms.lean",
+   "mode": "100644",
+   "bytes": 4844,
+   "sha256": "f5b3f1a3d938ece96ecd45a4429c81e12fec09d3fab3aafb5db8dfd63958c141",
+   "git_blob_sha1": "f93c0c70cc35162259cdba62a7f6267722ee9028",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Projection.lean",
+   "mode": "100644",
+   "bytes": 4124,
+   "sha256": "8e48672c9785ecbe22825112d452d150dd3bb6c923a39d8caeca031ab4cd1c57",
+   "git_blob_sha1": "1f0b686ac5c9074c27c944310657ae25270937ac",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/RankThreshold.lean",
+   "mode": "100644",
+   "bytes": 4044,
+   "sha256": "e88bb232194ba1f4b13e9cb714cb62456e8b1e9a1ec2b892c20bbb1a494941d4",
+   "git_blob_sha1": "025c204c826573c68080646344d852f14b425157",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Threshold.lean",
+   "mode": "100644",
+   "bytes": 3094,
+   "sha256": "f00d1beea0345fd2c4fe1beede62b6fd60357539a4d84e26c9d1781164723ad6",
+   "git_blob_sha1": "5ab6c63ca736a6dfdbfc50f20305ea5a3e0ad94a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/Tree.lean",
+   "mode": "100644",
+   "bytes": 317,
+   "sha256": "ca6e2452527ab64049db97bbbb3ab495b4165756a34b5a13184bbffaab2398a0",
+   "git_blob_sha1": "804f8876e64aec9591a2f36468881957c7807f79",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/LeanBB/XorSpace.lean",
+   "mode": "100644",
+   "bytes": 3939,
+   "sha256": "77e692505fa102bdfa8e86f99ec858a8a2ce0c400b34f16850172db382ed03e9",
+   "git_blob_sha1": "3db848bb663203900386ddca89c967c75a718437",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/PACKAGE_MANIFEST.json",
+   "mode": "100644",
+   "bytes": 10323598,
+   "sha256": "24cfc14495ed8a798ff0f0d26b198444382e65284569383a52007579f0adc2e1",
+   "git_blob_sha1": "321e4076571e00752b81f05f77813224e62e3959",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "two_gross/TwoGross512/Certified.lean",
+   "mode": "100644",
+   "bytes": 1090,
+   "sha256": "8bc3c36ae9de13be2bb7fc06262840c7afedaaadccb9432865f50c10afc12825",
+   "git_blob_sha1": "44556cb28f43bbaf6427b50eda4c73403d047b22",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/CompactXCertified.lean",
+   "mode": "100644",
+   "bytes": 345,
+   "sha256": "55b0e4abb065bd20b0bfcd21ca44e5bfcc2fb76dd29dad6c9a7653464f9bf10b",
+   "git_blob_sha1": "199e34b80518e072f2e191f883706007d6ef4b12",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/CompactXReduction.lean",
+   "mode": "100644",
+   "bytes": 4445,
+   "sha256": "da56ae11276b9aa3883ae07ad0a3c81f2fea4ee3f9de25b21b3c8f41deec45d5",
+   "git_blob_sha1": "081ca4b8c79e191b46a7ea891bc19d187a5d1fac",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/CompactZCertified.lean",
+   "mode": "100644",
+   "bytes": 345,
+   "sha256": "7e1181c84b2c03426d22d7a3096cfa2968e2899732409487fd2777885fec2127",
+   "git_blob_sha1": "f6019c4f2a3e7d3c76cf501a9dabe6cba466cc50",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/CompactZReduction.lean",
+   "mode": "100644",
+   "bytes": 4445,
+   "sha256": "4407b6e19efa3824a711f900d17898e8a1b628cd1d252e440a8b541a6be4e601",
+   "git_blob_sha1": "9c7b6c56c8a7a126643a51349ccb0658480adfdb",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/DataX.lean",
+   "mode": "100644",
+   "bytes": 28896,
+   "sha256": "6bd7920c8ff4d8e1422dbdea54ef3ac0f20a01302b8b5064bc8a52d5ed8cd055",
+   "git_blob_sha1": "3c2905e08984a121aa2898f4a8829ba89aa5f2db",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/DataXCertified.lean",
+   "mode": "100644",
+   "bytes": 800,
+   "sha256": "66ee6967f194bac6eadf6dd72dd08fc83e5379bf40ba817d12317ffbfc8d27e5",
+   "git_blob_sha1": "e0f35943441083b7c1d8d990e13146aa49949637",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/DataZ.lean",
+   "mode": "100644",
+   "bytes": 29280,
+   "sha256": "58cee57ddf6aa03bef2bc4ac712ccbdb0ac4ccd7b970e7c66e8b3f7b8fcc7d15",
+   "git_blob_sha1": "8ccfb8269937bd6f8762481bb8ac0ea9077d2638",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/DataZCertified.lean",
+   "mode": "100644",
+   "bytes": 800,
+   "sha256": "65cadb682fad5d5a002416253169824527c40a676d59350a8c094098b4850180",
+   "git_blob_sha1": "5801073ce916069385420a724bb230bb7ea84788",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/FiniteRule.lean",
+   "mode": "100644",
+   "bytes": 3051,
+   "sha256": "8fd7a3e2888b33907571c7974e6f283dbc9c095b57a9c5673d0dab7f724df575",
+   "git_blob_sha1": "a2ff39c4183ada048dee5e659142676f50fd8ba1",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/GroupedReduction.lean",
+   "mode": "100644",
+   "bytes": 4612,
+   "sha256": "5b7edf6a770f26c3bc00b6ca3c5454dbbece66aab9517a04d153e218f9390686",
+   "git_blob_sha1": "013bf7025ff75c926f55bdc51ccad3c23af2f2d7",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/LocalCost.lean",
+   "mode": "100644",
+   "bytes": 2002,
+   "sha256": "0e1d30081e08299537a681ad9d24fc72959ac323e8d93a36ca6e5a6faa1ce9b2",
+   "git_blob_sha1": "1a47c8414930764bf415240ad6d1a4f395df3292",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/LocalReduction.lean",
+   "mode": "100644",
+   "bytes": 2569,
+   "sha256": "7026bea3e30308e41dd653476a0d5ee4ea9e6d30bf0544e58147585a10b26458",
+   "git_blob_sha1": "41fd3d75ec0e8a520080e82a016f540a92a663a6",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/NegativeControls.lean",
+   "mode": "100644",
+   "bytes": 878,
+   "sha256": "e1d8b50305c2906041f5306c6a0e7e04c35ff4867798e3873dd1949f71346885",
+   "git_blob_sha1": "8189394c84f9f63faf1380e728955b7977602741",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/RawChecker.lean",
+   "mode": "100644",
+   "bytes": 3848,
+   "sha256": "229ef59f6f53cba73e66a7a58e9b43e9e275438914ab0cf9e15938947b35ecd5",
+   "git_blob_sha1": "26fd9b63bb8011dcdf12062a23cf08ba7f329299",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/RawXData.lean",
+   "mode": "100644",
+   "bytes": 312,
+   "sha256": "64357c53efcda3b440b14496aa9366caf72bba64696c9687b7c7d4005fd8045f",
+   "git_blob_sha1": "5dceceed0c5796e8aadaabeb5cf9fd6413c75899",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/RawXModel.lean",
+   "mode": "100644",
+   "bytes": 34880,
+   "sha256": "1d78d947520bec71de051983a9f36e6323e99cad86e4a1a0004390100281f438",
+   "git_blob_sha1": "b3677411e8fc6798b899c39050083f75c6e13752",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/RawZData.lean",
+   "mode": "100644",
+   "bytes": 312,
+   "sha256": "c29c03660dab1f3729c7c25e2a5ea31e45b85c01133b1fcf85337f4efaefe9d5",
+   "git_blob_sha1": "37454a305fbc5f93cba2b6d15b6379465d9facad",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/RawZModel.lean",
+   "mode": "100644",
+   "bytes": 34624,
+   "sha256": "cdb6e6501d1e8f7bc5e2e0adac06d9592be8b64d1f9d0458a7d02717acd4249a",
+   "git_blob_sha1": "30741d7067c16821754304e4a6554c56f176f55c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/Sparse.lean",
+   "mode": "100644",
+   "bytes": 3737,
+   "sha256": "0ca6821037d4897a1424e3afddb35fe35ae621e708ee088c084cbe15924fe3d3",
+   "git_blob_sha1": "6f00cd443808003a9cda0a45f2dfd89297655492",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/SymmetryX.lean",
+   "mode": "100644",
+   "bytes": 47517,
+   "sha256": "7ddb4e3e44ad4a522edcd9fa9183862f3c0c7fb4f49eb383dd02980b869fc1dd",
+   "git_blob_sha1": "0891d6fdde0e832389f84ffdce5259b8ad9d09fb",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/TwoGross512/SymmetryZ.lean",
+   "mode": "100644",
+   "bytes": 47514,
+   "sha256": "0ff7421911b579d84744b253e110c1c5644d2fe10f05ae9e78ce4be276c8f60a",
+   "git_blob_sha1": "ffa07ce06bee69997790726e93d428361ed82997",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/lake-manifest.json",
+   "mode": "100644",
+   "bytes": 3225,
+   "sha256": "b7009f50b20191aa83a674a02c8738ec4c82929703c32b38e05b36eedc320c36",
+   "git_blob_sha1": "659062c8c4f9b72de9f302e49963f2c0f2638cf0",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "two_gross/lakefile.toml",
+   "mode": "100644",
+   "bytes": 302,
+   "sha256": "319e4c6b600ae247b63ce1df31f4bef61c1c284d1297a47b3e9b3e96eb4925b2",
+   "git_blob_sha1": "e868e4e22a8b17f6f91d54ad456e6fc5fd84638a",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "two_gross/lean-toolchain",
+   "mode": "100644",
+   "bytes": 29,
+   "sha256": "194fcae7a59d3268baa175bd3e352dafab6954fe08a5b7caec13bedf36f80315",
+   "git_blob_sha1": "bd19bde0ce12df3a11c3f4fd0b7513c30693d72c",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "MATCH"
+  },
+  {
+   "path": "two_gross/receipts/two_gross.jsonl",
+   "mode": "100644",
+   "bytes": 1355684,
+   "sha256": "d6350efdc4d316bf4fbd81b4f6893ee04e36db5a7ba2e4c8ec39539330fd4f4e",
+   "git_blob_sha1": "d086975522683b3e5b1bc178ac824f62d1d6f229",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED"
+  },
+  {
+   "path": "verify.py",
+   "mode": "100644",
+   "bytes": 3275,
+   "sha256": "c2d7fbd023ca1f90cb93c7a67b76d3594160f7976f079a1487b11d43384e75f9",
+   "git_blob_sha1": "010ed9cc3a42713d05fcae4179f581171ce81a3f",
+   "git_blob_recomputed": true,
+   "worktree_equals_commit": true,
+   "publisher_record": "UNLISTED",
+   "screen_flags": [
+    "script-with-interpreter-line"
+   ]
+  }
+ ],
+ "dataset_files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 2800,
+   "sha256": "fa3c404460c2c1cc3be76cb2e557cd8243beab9dc2a20b752a5db2eeca1c8065",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "UNLISTED"
+  },
+  {
+   "path": "README.md",
+   "bytes": 14807,
+   "sha256": "097f77cd627d238e3bf5086e7b83ee1ac458d404bacd885572f24476493f35fb",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "UNLISTED"
+  },
+  {
+   "path": "SHA256SUMS",
+   "bytes": 4824,
+   "sha256": "55216a0a63c7e37a577beafc5906ef65c84fcb23be0a6c12ab9c4ab942c2d3c4",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "UNLISTED"
+  },
+  {
+   "path": "circuits.parquet",
+   "bytes": 13081,
+   "sha256": "3462249cbebc5cd870c02d8e14577b20e0ce050e794baf7d2d7da5bbbf035655",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "UNLISTED"
+  },
+  {
+   "path": "cultivation_t_d5_42q/acceptance.json",
+   "bytes": 263,
+   "sha256": "3dc93c26da106d9c01aa8e7dac120340fc9268d9b990c62c0fc1d483f4d4ef35",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "cultivation_t_d5_42q/circuit.json",
+   "bytes": 162526,
+   "sha256": "f6d295c9265457d06e0a995970b1720bea8daca4676e85c48b90718ba0b0584a",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "cultivation_t_d5_42q/circuit.qasm",
+   "bytes": 36210,
+   "sha256": "60d10426ea611fa03f75576d968e9273f9aa3e61bb8b182c53578d192e985e36",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "cultivation_t_d5_42q/circuit_s_proxy.stim",
+   "bytes": 68660,
+   "sha256": "974249636952c90c8f76077928dce56b36d235378d0e496f8dd3e313a4c93adb",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "cultivation_t_d5_42q/code.json",
+   "bytes": 1833,
+   "sha256": "50690e37d2fed0a386db9c726cbdb8f0d28fdf2d08db186d0670ee829d42c974",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "cultivation_t_d5_42q/failure.json",
+   "bytes": 1177,
+   "sha256": "9947d6b8e92f83eab9d5961feaf4326df1a981fd278190690e54db06beab06b7",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "gross_d12_432q/X.stim",
+   "bytes": 247009,
+   "sha256": "499213d69c0d5fadaefb9ce447d697aca5062c21babcfebec9c2cbe0fc37fe91",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "gross_d12_432q/X_failure.json",
+   "bytes": 1610,
+   "sha256": "aad241f6644a4be0a28839cf2652750145c4fcc7426674319e5ab728798c85ff",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "gross_d12_432q/Z.stim",
+   "bytes": 247121,
+   "sha256": "fbfce213187535891d259c13d7c586227fed6c88f779516714b667ca0a98ceb4",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "gross_d12_432q/Z_failure.json",
+   "bytes": 1661,
+   "sha256": "4af71f269c58abf21fd7931810ea3032d0a334cf98095364cc1e719f78ccbddf",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_291q_62210layers/X.stim",
+   "bytes": 69735084,
+   "sha256": "2b74a514e05cca3f5f8da0aa3c1f59b89da0a2bb4a28f813f1712b8d369bd7ea",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_291q_62210layers/X_failure.json",
+   "bytes": 2382,
+   "sha256": "54868c9ad3c8f5279fd60b56b1a8d2e22e4dd2e92c8384d92399475f6fad4e7d",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_291q_62210layers/Z.stim",
+   "bytes": 69737651,
+   "sha256": "862eb35055cd3c26754f7fee42ea508ca0f38552f8aff9281e0b46490d082e35",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_291q_62210layers/Z_failure.json",
+   "bytes": 2403,
+   "sha256": "16d832b366eb3e8f722a4d7c93c2ea666751931aa0099d92246fcad6396bb69c",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_306q_10370layers/X.stim",
+   "bytes": 13152999,
+   "sha256": "d6e167a6e76ed01fb37534ef6877082f582f37c184e29413e10d09752e35adda",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_306q_10370layers/X_failure.json",
+   "bytes": 2364,
+   "sha256": "9585acc92cedb8b56c382640cddb62a6b175bb89e2b9b5c61a799152eb6b5d90",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_306q_10370layers/Z.stim",
+   "bytes": 13155563,
+   "sha256": "0e12de85d8fbc2f9fcc05dddc3e944df822a044c0ec780c3f438457d50beb9f5",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_306q_10370layers/Z_failure.json",
+   "bytes": 2385,
+   "sha256": "663785bf30c7b05b53c167ca67090e430871c75f4f5c5d64da1deafd6ea31e9c",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_315q_6914layers/X.stim",
+   "bytes": 9383007,
+   "sha256": "a8d0f186f723884812f29355b302735a9f029a7e44266667c3422b5790254a50",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_315q_6914layers/X_failure.json",
+   "bytes": 2364,
+   "sha256": "cce3d4778af7b377e99c85a0cd89c6e1537edd413f7b83a021e8646c30803cdf",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_315q_6914layers/Z.stim",
+   "bytes": 9385571,
+   "sha256": "6c1fe8b743cc48efe7935964f69f4d06fa9545f896d94fecc61c9db879bc2b9c",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_315q_6914layers/Z_failure.json",
+   "bytes": 2385,
+   "sha256": "e621023df43bb5d1734017bcd55b87918026d81d871eaafdf5dc143906446e9a",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_324q_5186layers/X.stim",
+   "bytes": 7498050,
+   "sha256": "d9378e1920c161388e1bf028e6b8df030976640d03fea21984d02bb0ea43e979",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_324q_5186layers/X_failure.json",
+   "bytes": 2364,
+   "sha256": "c808283df6b00ad4da9e2f0ff3a7be628179fa764d4b6a000a16c9f794e4da88",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_324q_5186layers/Z.stim",
+   "bytes": 7500611,
+   "sha256": "4bccee2fcd7eeae8badd9acd62da3f1f3f9c5062335462fa76fcf1e662c0ed33",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_324q_5186layers/Z_failure.json",
+   "bytes": 2385,
+   "sha256": "5f859686259c62437bae63beabd7194c969edc831c2b125a085081082c0d188f",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_342q_3458layers/X.stim",
+   "bytes": 5613159,
+   "sha256": "8e81b7eb1b4c73002d25fd0293e3a3cdbc587471474ddf8f45a140d5679eb335",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_342q_3458layers/X_failure.json",
+   "bytes": 2364,
+   "sha256": "e31443419e388b7d70f8bbb9fcabc78423b974dfde9ac0b179d83632be966017",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_342q_3458layers/Z.stim",
+   "bytes": 5615723,
+   "sha256": "1930d14c1ced555b7a7af1ca07c67736e18ec82e7613158ae09bbf243d51b5e6",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_342q_3458layers/Z_failure.json",
+   "bytes": 2385,
+   "sha256": "7c52be5a05178dbcc4908245d522d1a24127022600003bb92931bd05456d7ffd",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_396q_1730layers/X.stim",
+   "bytes": 3729837,
+   "sha256": "57ef41fe3a9ac715455cd6a6780ce94d540a272f09d0add29110e0bae809471d",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_396q_1730layers/X_failure.json",
+   "bytes": 2436,
+   "sha256": "943a395e4251988a4c5862ae817b7b0675838db6415d1b53cada5a1f880a7827",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_396q_1730layers/Z.stim",
+   "bytes": 3732383,
+   "sha256": "040a4fb652c45cc1df015a5bb2df3f91451e0677fce0be31ae9926e67ae0c794",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_396q_1730layers/Z_failure.json",
+   "bytes": 2457,
+   "sha256": "b00e7191848bdf94935d11327f6efc955b6ba8d7118f49c5023e7f306b29dea1",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_504q_866layers/X.stim",
+   "bytes": 2800101,
+   "sha256": "8ce49761ee44518d096089bf38e57ca45aa36545a05327ccb3803ed501ebf59d",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_504q_866layers/X_failure.json",
+   "bytes": 2436,
+   "sha256": "cb4d427b2b8717b9d34e837fade523181ce6f3015de88b6b734a7528daabd09f",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_504q_866layers/Z.stim",
+   "bytes": 2802647,
+   "sha256": "2f8c200f42de26068315c5f8e084b267ab95328b5d169569315af2507b0a0971",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_504q_866layers/Z_failure.json",
+   "bytes": 2457,
+   "sha256": "429e2e98f76abe6526e0b661583303e576d79e33e40fe3758777df75f0347a58",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_512layers/X.stim",
+   "bytes": 2269284,
+   "sha256": "3ca529f3877037a5bb3058a9e1f97c67a44f022dfcf53b2962a77b7d946b0643",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_512layers/X_failure.json",
+   "bytes": 2436,
+   "sha256": "437c761ba263bdd3198bd2ca65dcf112b49a4e10037b6913b69ac3d5dcabede5",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_512layers/Z.stim",
+   "bytes": 2271850,
+   "sha256": "3672a5c7f359bf5718f89c5cc1b77b4922ce6c4b493b306c8f39ae6bdb6eb179",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_512layers/Z_failure.json",
+   "bytes": 2457,
+   "sha256": "2ee6053e547f9b33c5d5a5b28e22bfa2324882aba512846753889fc5283bca00",
+   "registered_subject": true,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_648layers/X.stim",
+   "bytes": 2560688,
+   "sha256": "42d649ddc92b63d1a6d15be01dbb50ca8684d3538455d439b6a6d3ffba3544f3",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_648layers/X_failure.json",
+   "bytes": 2436,
+   "sha256": "f59593037fdd9f5b7fa4e88984929105dce2dd0759fd259f452ba60022000c53",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_648layers/Z.stim",
+   "bytes": 2563210,
+   "sha256": "06113c00198dc903e49ea4c326c4200f4f19fe8ae56c0cd9d2434df7dba0036f",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  },
+  {
+   "path": "two_gross_d18_576q_648layers/Z_failure.json",
+   "bytes": 2457,
+   "sha256": "9ab7fc7fee80b83ebe749c6f7e5b191bbb4d0e0fb44268a364c9279d36ea7ffe",
+   "registered_subject": false,
+   "platform_object_id": "MATCH",
+   "publisher_SHA256SUMS": "MATCH"
+  }
+ ]
+}
